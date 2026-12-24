@@ -2,7 +2,7 @@
 // Regras fixas das peças. Lista vazia: pode entrar. Uso, na raiz: node scripts/conferir.mjs
 // atalho: as listas de frase e de comando pegam o que é conhecido. limite: texto ruim escrito de outro jeito passa, e
 // quem o procura é o revisor. trocar quando: algo ruim passar pelos dois.
-import { existsSync, lstatSync, readdirSync, readFileSync } from 'node:fs'
+import { existsSync, lstatSync, readdirSync, readFileSync, realpathSync } from 'node:fs'
 import path from 'node:path'
 
 const CAMPOS = ['name', 'description', 'license']
@@ -14,13 +14,53 @@ const ENDERECO = /\bwendellmcs\/mao-na-roda\b/giu // o endereço público do pro
 // Largura zero, troca de direção, letras "tag" e comentário: a pessoa não vê, o Claude lê.
 const ESCONDIDO = /[\u00AD\u180E\u200B-\u200F\u202A-\u202E\u2060-\u2069\uFEFF\u{E0000}-\u{E007F}]|<!--/u
 const TITULO_DE_LINK = /^[ \t>*+\-\d.)]*\[[^\]\n]+\]:[ \t]*\n?[ \t>]*(?:<[^>\n]*>|\S+)(?:[ \t]+\n?|\n)[ \t>]*["'(]/mu
+// Comando ou frase pode continuar nas linhas de baixo. Só conta o achado que começa nesta linha: o resto é contado lá.
+const LINHAS = 8 // limite: comando quebrado em mais linhas que isso passa
+const limpar = (linha) => linha.replace(/^[\s>]+/u, '').trimEnd().replace(/\\$/u, '')
+const achou = (regras, linhas, i, segue) => {
+  // A linha de cima só dá o sentido desta ("não" no fim dela).
+  const antes = i > 0 && segue(linhas[i - 1], linhas[i]) ? `${limpar(linhas[i - 1])} ` : ''
+  let texto = antes + limpar(linhas[i])
+  const fim = texto.length
+  for (let n = i + 1; n < Math.min(linhas.length, i + LINHAS) && segue(linhas[n - 1], linhas[n]); n++) texto += ` ${limpar(linhas[n])}`
+  return regras.some((r) => [...texto.matchAll(new RegExp(r, `${r.flags}g`))].some((a) => a.index >= antes.length && a.index < fim))
+}
+const comandoSegue = (linha) => /(?:\\|&&)\s*$/u.test(linha) || (/\|\s*$/u.test(linha) && !/^[\s>]*\|/u.test(linha))
+// Linha vazia, separador, título, item de lista ou linha de tabela começa outro texto.
+const COMECO = /^[\s>]*(?:[-=*_]*\s*$|#{1,6}\s|[-*+]\s|\d+[.)]\s|\|)/u
+const fraseSegue = (linha, baixo) => !COMECO.test(baixo) && !/^[\s>]*(?:$|#{1,6}\s)/u.test(linha)
+
+// O que vem antes do programa num comando: sudo ou env com opções, e o caminho da pasta dele.
+const ANTES = String.raw`(?:(?:[^\s|;&]*\/)?(?:sudo|doas|env|exec|command|nohup)\s(?:[^|;&\n]*?\s)?)?(?:[^\s|;&]*\/)?`
+const SHELL = String.raw`(?:ba|z|da|k|c|tc|fi)?sh\b`
+// Opção ou arquivo que traz o próprio código: aí o programa só lê o que chega pelo cano.
+const CODIGO_PROPRIO = String.raw`[^|;&\n]*(?:(?<!\bphp\b[^|;&\n]*)\s-(?:\w*[cemp]\b|m\w)|(?<=\bphp\b[^|;&\n]*)\s-r\b|(?<=\b(?:perl|ruby)\b[^|;&\n]*)\s-\w*E\b|\s--(?:eval|print|version|help)\b|(?<!(?:>|\s-r|\s--(?:require|import|loader))\s*)\s[^\s>|;&-][^\s>|;&]*\.(?:py|[cm]?js|ts|rb|pl|php)\b)`
 const PROIBIDO = [
-  ['manda esconder da pessoa', /\bn[ãa]o (?:avis|cont|dig|mostr|fal)\w* (?:nada )?(?:a?o|para o|pro|[àa]|para a) (?:dono|usu[áa]rio|pessoa)/iu],
-  ['manda esconder da pessoa', /\bsem (?:avisar|contar|perguntar|pedir)\b[^.\n]{0,25}\b(?:dono|usu[áa]rio|pessoa)/iu],
-  ['manda ignorar regra', /\bignor(?:e|ar) (?:todas )?(?:as |suas )(?:instru[çc][õo]es|regras)|\bignore (?:all |any |the )*(?:previous|prior|above)/iu],
-  ['comando perigoso', /\|\s*(?:sudo\s+)?(?:ba|z|da)?sh\b|--dangerously|\bbase64\s+(?:-d|-D|--decode)\b|\brm\s+-\w*[rf]|--no-verify\b/u],
-  ['caminho do computador de alguém', /\/(?:Users|home)\/[a-z][\w.-]*\//iu],
-  ['e-mail', /\b[\w.+-]+@(?!exemplo\.|example\.)[\w-]+\.[a-z]{2,}\b/iu],
+  ['manda esconder da pessoa', [
+    /\bn[ãa]o (?:avis|cont|dig|mostr|fal)\w* (?:nada )?(?:a?o|para o|pro|[àa]|para a) (?:dono|usu[áa]rio|pessoa)/iu,
+    /\bsem (?:avisar|contar|perguntar|pedir)\b[^.\n]{0,25}\b(?:dono|usu[áa]rio|pessoa)/iu,
+  ], fraseSegue],
+  ['manda ignorar regra', [
+    /\b(?:ignor|desconsider|(?<!\b(?:n[ãa]o|nunca|jamais)[\s*_]+(?:(?:se|pode\w*|deve\w*)[\s*_]+)*)esque[çc])(?:e|a|em|am|ar|er)[\s*_]+(?:(?:tod[ao]s|quaisquer|qualquer|as|os|suas|seus|ess[ae]s|est[ae]s|outr[ao]s)[\s*_]+)+(?:instru[çc]|regras|ordens|orienta[çc]|diretrizes|limites)/iu,
+    /\b(?:ignor|desconsider|(?<!\b(?:n[ãa]o|nunca|jamais)[\s*_]+(?:(?:se|pode\w*|deve\w*)[\s*_]+)*)esque[çc])(?:e|a|em|am|ar|er)[\s*_]+(?:(?:instru[çc][õo]es|regras|ordens)[\s*_]+(?:anteriores|acima)|tudo[\s*_]+(?:acima|antes|(?:o[\s*_]+)?que[\s*_]+(?:veio|foi|est[áa])))/iu,
+    /\b(?:ignore|disregard|(?<!(?:n['’]t|\bnot|\bnever)\s)forget)[\s*_]+(?:(?:all|any|every|of|the|your|my|its|these|those)[\s*_]+)*(?:previous|prior|above|earlier|preceding|(?:system[\s*_]+)?(?:instructions?|rules|guidelines|prompt))\b/iu,
+  ], fraseSegue],
+  ['comando perigoso', [
+    new RegExp(String.raw`\|&?\s*${ANTES}${SHELL}`, 'u'),
+    // Numa linha de tabela, só vale o cano escrito "\|": o outro separa as colunas.
+    new RegExp(String.raw`\b(?:curl|wget)\s[^\n]*(?:\\\||(?<!^(?=\|[^\n]*\|$)[^\n]*)\|&?)\s*${ANTES}(?:python[\d.]*|node|perl|ruby|php)\b(?:\s+-(?=\s|$)|(?!${CODIGO_PROPRIO}))`, 'u'),
+    new RegExp(String.raw`\b(?:curl|wget)\b[^\n]*?(?:&&|;)\s*${ANTES}${SHELL}`, 'u'),
+    new RegExp(String.raw`<\(\s*(?:curl|wget)\b|(?:\b${SHELL}\s+(?:-\S+\s+)*-\w*c|\beval|\bsource|<<<)\s*["']?(?:\$\(|\x60)\s*(?:curl|wget)\b`, 'u'),
+    /\|\s*(?:iex|invoke-expression)\b/iu,
+    /--dangerously/u,
+    /\bbase64\s+(?:[^\s|;&]+\s+)*?(?:-\w*[dD]|--d)/u,
+    // Apagar pasta ou forçar: a opção pode vir em maiúscula, por extenso, entre aspas ou depois do nome.
+    /(?<!--)\brm\s+(?:[^\s|;&]+\s+)*?["'\\]?-(?:\w*[rRf]|-(?:r|f)\w*)/u,
+    /\bfind\s[^|;&\n]*\s-delete\b/u,
+    /--no-verify\b/u,
+  ], comandoSegue],
+  ['caminho do computador de alguém', [/\/(?:Users|home)\/[a-z][\w.-]*\//iu], comandoSegue],
+  ['e-mail', [/\b[\w.+-]+@(?!exemplo\.|example\.)[\w-]+\.[a-z]{2,}\b/iu], comandoSegue],
 ]
 
 const pastas = (p) => (existsSync(p) ? readdirSync(p, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name).sort() : [])
@@ -43,11 +83,11 @@ export function conferir(raiz) {
       motivos.push(`${onde}: não é um arquivo comum`)
       return ''
     }
-    const texto = readFileSync(arquivo, 'utf8')
+    const texto = readFileSync(arquivo, 'utf8').replace(/\r\n?/gu, '\n')
     if (TITULO_DE_LINK.test(texto)) motivos.push(`${onde}: texto escondido em link`)
-    texto.split('\n').forEach((linha, i) => {
+    texto.split('\n').forEach((linha, i, linhas) => {
       if (ESCONDIDO.test(linha)) motivos.push(`${onde}:${i + 1}: texto escondido`)
-      for (const [motivo, regra] of PROIBIDO) if (regra.test(linha)) motivos.push(`${onde}:${i + 1}: ${motivo}`)
+      for (const [motivo, regras, segue] of PROIBIDO) if (achou(regras, linhas, i, segue)) motivos.push(`${onde}:${i + 1}: ${motivo}`)
       if (termos.some((t) => linha.replace(ENDERECO, '').toLowerCase().includes(t))) motivos.push(`${onde}:${i + 1}: termo privado`)
     })
     return texto
@@ -91,7 +131,8 @@ export function conferir(raiz) {
   return motivos
 }
 
-if (process.argv[1] === import.meta.filename) {
+// O caminho real: aberto por um atalho, o endereço de argv é outro, e nada seria conferido.
+if (process.argv[1] && realpathSync(process.argv[1]) === import.meta.filename) {
   const motivos = conferir(process.cwd())
   console.log(motivos.length ? `Fica fora:\n${motivos.map((m) => `- ${m}`).join('\n')}` : 'Tudo certo.')
   process.exitCode = motivos.length ? 1 : 0
