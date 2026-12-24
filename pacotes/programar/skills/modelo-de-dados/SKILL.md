@@ -1,6 +1,6 @@
 ---
 name: modelo-de-dados
-description: "Desenhar tabelas e mudar banco em uso sem perder dados (SQLite, Postgres, Supabase, D1, MySQL). Use SEMPRE que a pessoa for criar, alterar, separar, renomear ou apagar tabela ou coluna, pedir um comando SQL que muda o banco, ou não souber como guardar algo. Traz a cópia antes, a ordem segura e o comando testado."
+description: "Desenhar tabelas e mudar banco em uso sem perder dados (SQLite, Postgres, Supabase, D1, MySQL). Use SEMPRE que a pessoa for criar, alterar, separar, renomear ou apagar tabela ou coluna, pedir um comando SQL que muda o banco, ou não souber como guardar algo. Traz a cópia antes, a ordem segura e o comando testado. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Modelo de dados
 

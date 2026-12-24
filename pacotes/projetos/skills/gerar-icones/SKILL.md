@@ -1,6 +1,6 @@
 ---
 name: gerar-icones
-description: "Ícones de app, site e extensão do Chrome: favicon, apple-touch-icon, maskable, PWA e todos os tamanhos. Use SEMPRE que o projeto precisar de ícone, ou ele sair cortado, borrado, com borda, não aparecer, ou o app não instalar por causa dele. O desenho é em código, sem site de fora. Cores e marca: identidade-visual."
+description: "Ícones de app, site e extensão do Chrome: favicon, apple-touch-icon, maskable, PWA e todos os tamanhos. Use SEMPRE que o projeto precisar de ícone, ou ele sair cortado, borrado, com borda, não aparecer, ou o app não instalar por causa dele. O desenho é em código, sem site de fora. Cores e marca: identidade-visual. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Gerar ícones
 

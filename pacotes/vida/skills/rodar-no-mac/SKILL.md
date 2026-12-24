@@ -1,6 +1,6 @@
 ---
 name: rodar-no-mac
-description: "Jogo ou programa de Windows no Mac, app antigo (Intel), emulador, app bloqueado pelo Mac e transferência de save. Use SEMPRE que a pessoa quiser rodar no Mac algo que não foi feito para ele, tiver um .exe, um app que parou depois de atualizar, ou quiser levar o progresso de um jogo. Traz o caminho mais barato e os limites."
+description: "Jogo ou programa de Windows no Mac, app antigo (Intel), emulador, app bloqueado pelo Mac e transferência de save. Use SEMPRE que a pessoa quiser rodar no Mac algo que não foi feito para ele, tiver um .exe, um app que parou depois de atualizar, ou quiser levar o progresso de um jogo. Traz o caminho mais barato e os limites. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Rodar no Mac
 

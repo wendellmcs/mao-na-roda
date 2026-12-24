@@ -1,6 +1,6 @@
 ---
 name: achar-ferramenta
-description: "Escolher ferramenta, app, skill, conector ou biblioteca. Use SEMPRE que a pessoa perguntar o que usar, mandar link querendo saber se presta, pensar em trocar, assinar ou instalar algo novo. Recomenda uma, ou nenhuma. Serviço já escolhido: ligar-ferramentas. Só segurança: instalar-com-seguranca."
+description: "Escolher ferramenta, app, skill, conector ou biblioteca. Use SEMPRE que a pessoa perguntar o que usar, mandar link querendo saber se presta, pensar em trocar, assinar ou instalar algo novo. Recomenda uma, ou nenhuma. Serviço já escolhido: ligar-ferramentas. Só segurança: instalar-com-seguranca. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Achar a ferramenta certa
 

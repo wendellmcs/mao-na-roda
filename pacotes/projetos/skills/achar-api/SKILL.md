@@ -1,6 +1,6 @@
 ---
 name: achar-api
-description: "API pública e grátis para app, site ou planilha: CEP, CNPJ, dólar, Selic, feriados, clima, cidades, DDD, livro por ISBN. Use SEMPRE que um projeto precisar buscar dado de fora ou preencher algo sozinho. Traz endereço testado, limite de uso e as armadilhas brasileiras (CNPJ com letras, feriado que não é nacional)."
+description: "API pública e grátis para app, site ou planilha: CEP, CNPJ, dólar, Selic, feriados, clima, cidades, DDD, livro por ISBN. Use SEMPRE que um projeto precisar buscar dado de fora ou preencher algo sozinho. Traz endereço testado, limite de uso e as armadilhas brasileiras (CNPJ com letras, feriado que não é nacional). Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Achar uma API pública
 

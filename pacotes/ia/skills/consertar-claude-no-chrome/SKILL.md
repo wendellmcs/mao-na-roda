@@ -1,6 +1,6 @@
 ---
 name: consertar-claude-no-chrome
-description: "Claude no Chrome que não conecta no Claude Code. Use SEMPRE que aparecer 'Browser extension is not connected', 'No browsers are connected', 'Receiving end does not exist' ou 'Not detected', o Claude não achar o navegador, as ferramentas do navegador sumirem ou o Chrome parar no meio da tarefa."
+description: "Claude no Chrome que não conecta no Claude Code. Use SEMPRE que aparecer 'Browser extension is not connected', 'No browsers are connected', 'Receiving end does not exist' ou 'Not detected', o Claude não achar o navegador, as ferramentas do navegador sumirem ou o Chrome parar no meio da tarefa. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Consertar o Claude no Chrome
 

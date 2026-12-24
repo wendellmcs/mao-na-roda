@@ -1,6 +1,6 @@
 ---
 name: computador-limpo-e-seguro
-description: "Disco cheio, limpeza, resto de programa, aviso ou janela dizendo que há vírus, programa suspeito e segurança do Wi-Fi de casa ou público. Use SEMPRE que a pessoa quiser liberar espaço, apagar algo do computador, ou perguntar se um aviso, programa ou rede é perigoso. Só apaga com o sim. Lentidão: computador-com-problema."
+description: "Disco cheio, limpeza, resto de programa, aviso ou janela dizendo que há vírus, programa suspeito e segurança do Wi-Fi de casa ou público. Use SEMPRE que a pessoa quiser liberar espaço, apagar algo do computador, ou perguntar se um aviso, programa ou rede é perigoso. Só apaga com o sim. Lentidão: computador-com-problema. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Computador limpo e seguro
 

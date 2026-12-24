@@ -1,6 +1,6 @@
 ---
 name: app-fora-do-ar
-description: "Site ou app publicado que caiu, está lento ou dando erro, e aviso antes do usuário reclamar. Use SEMPRE que algo no ar parar ou piorar, ou a pessoa quiser vigiar o site, avisar usuários ou rever uma queda. Traz a ordem dos primeiros minutos e o aviso pronto. Invasão: golpe-ou-invasao. Erro na Cloudflare: logs-cloudflare."
+description: "Site ou app publicado que caiu, está lento ou dando erro, e aviso antes do usuário reclamar. Use SEMPRE que algo no ar parar ou piorar, ou a pessoa quiser vigiar o site, avisar usuários ou rever uma queda. Traz a ordem dos primeiros minutos e o aviso pronto. Invasão: golpe-ou-invasao. Erro na Cloudflare: logs-cloudflare. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # App fora do ar
 

@@ -1,6 +1,6 @@
 ---
 name: relatorio-tecnico
-description: "Relatório técnico, laudo, parecer, causa raiz, vistoria. Use SEMPRE que a pessoa precisar pôr por escrito o que viu, mediu ou consertou, explicar uma falha a cliente, chefe ou juiz, ou colar anotações de visita. Separa visto, relatado e deduzido, não inventa medida e diz quem pode assinar. Ata de reunião: reuniao-em-acoes."
+description: "Relatório técnico, laudo, parecer, causa raiz, vistoria. Use SEMPRE que a pessoa precisar pôr por escrito o que viu, mediu ou consertou, explicar uma falha a cliente, chefe ou juiz, ou colar anotações de visita. Separa visto, relatado e deduzido, não inventa medida e diz quem pode assinar. Ata de reunião: reuniao-em-acoes. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Relatório técnico
 

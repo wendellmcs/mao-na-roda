@@ -1,6 +1,6 @@
 ---
 name: aparecer-no-google
-description: "Google, Maps e respostas de IA para negócio ou site. Use SEMPRE que a pessoa quiser aparecer no Google ou no Maps, criar ou arrumar o perfil, escolher nome, endereço ou área de atendimento, disser que ninguém acha o negócio ou site, que as visitas caíram, que a IA do Google responde no lugar do site, que quer sair dessas respostas sem sumir da busca, ou citar robots.txt, SEO, avaliações, estrelas, Perfil da Empresa ou llms.txt; e quando alguém cobrar para colocar em primeiro lugar ou mandar proposta de agência. Traz controles e regras novas de 2025 e 2026, que mudaram o que valia antes, textos prontos e um plano de uma semana."
+description: "Google, Maps e respostas de IA para negócio ou site. Use SEMPRE que a pessoa quiser aparecer no Google ou no Maps, criar ou arrumar o perfil, escolher nome, endereço ou área de atendimento, disser que ninguém acha o negócio ou site, que as visitas caíram, que a IA do Google responde no lugar do site, que quer sair dessas respostas sem sumir da busca, ou citar robots.txt, SEO, avaliações, estrelas, Perfil da Empresa ou llms.txt; e quando alguém cobrar para colocar em primeiro lugar ou mandar proposta de agência. Traz controles e regras novas de 2025 e 2026, que mudaram o que valia antes, textos prontos e um plano de uma semana. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Aparecer no Google
 

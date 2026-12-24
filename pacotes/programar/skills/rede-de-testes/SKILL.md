@@ -1,6 +1,6 @@
 ---
 name: rede-de-testes
-description: "Testes para o que não pode quebrar num app. Use SEMPRE que mudanças quebrarem outras partes, a pessoa perguntar o que testar, mostrar um teste, pedir cobertura, ou só descobrir defeito pelo cliente, mesmo sem saber programar. Traz a ordem pelo estrago e a prova de que o teste pega o erro."
+description: "Testes para o que não pode quebrar num app. Use SEMPRE que mudanças quebrarem outras partes, a pessoa perguntar o que testar, mostrar um teste, pedir cobertura, ou só descobrir defeito pelo cliente, mesmo sem saber programar. Traz a ordem pelo estrago e a prova de que o teste pega o erro. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Rede de testes
 

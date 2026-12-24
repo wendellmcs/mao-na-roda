@@ -1,6 +1,6 @@
 ---
 name: golpe-ou-invasao
-description: "Golpe, fraude e conta invadida no Brasil. Use SEMPRE que a pessoa mostrar mensagem, ligação, link, boleto ou cobrança e perguntar se paga, se é golpe ou o que fazer; receber Pix de desconhecido ou pedido para devolver Pix; tiver mandado dinheiro, senha ou código a alguém suspeito; ou tiver WhatsApp, e-mail, rede social, gov.br, celular ou computador invadido, clonado ou roubado. Traz a ordem certa dos primeiros minutos, os prazos do Pix e a mensagem pronta. Dado de cliente vazado: privacidade-lgpd."
+description: "Golpe, fraude e conta invadida no Brasil. Use SEMPRE que a pessoa mostrar mensagem, ligação, link, boleto ou cobrança e perguntar se paga, se é golpe ou o que fazer; receber Pix de desconhecido ou pedido para devolver Pix; tiver mandado dinheiro, senha ou código a alguém suspeito; ou tiver WhatsApp, e-mail, rede social, gov.br, celular ou computador invadido, clonado ou roubado. Traz a ordem certa dos primeiros minutos, os prazos do Pix e a mensagem pronta. Dado de cliente vazado: privacidade-lgpd. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Golpe ou invasão
 

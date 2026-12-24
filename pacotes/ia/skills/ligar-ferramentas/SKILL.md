@@ -1,6 +1,6 @@
 ---
 name: ligar-ferramentas
-description: "Ligar o Claude a Gmail, Drive, Figma, Excel, Supabase, Postgres, Stripe, Resend, n8n, Blender, Godot, arXiv, Serena, Repomix, GitMCP ou Open CoDesign, e ver gasto de tokens. Use SEMPRE que a pessoa quiser que o Claude leia ou mexa em um serviço, ou passar chave para isso. Traz o caminho oficial e a menor permissão."
+description: "Ligar o Claude a Gmail, Drive, Figma, Excel, Supabase, Postgres, Stripe, Resend, n8n, Blender, Godot, arXiv, Serena, Repomix, GitMCP ou Open CoDesign, e ver gasto de tokens. Use SEMPRE que a pessoa quiser que o Claude leia ou mexa em um serviço, ou passar chave para isso. Traz o caminho oficial e a menor permissão. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Ligar ferramentas
 

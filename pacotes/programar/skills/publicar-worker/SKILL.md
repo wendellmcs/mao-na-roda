@@ -1,6 +1,6 @@
 ---
 name: publicar-worker
-description: "Publicar ou voltar versão na Cloudflare (Workers, PWA, D1) sem estragar o banco nem vazar chave. Use SEMPRE que a pessoa quiser pôr no ar, publicar com pressa, desfazer uma publicação ou aplicar migração num projeto com wrangler, mesmo na primeira vez. Traz a conferência antes e o caminho de volta. Ler erros: logs-cloudflare."
+description: "Publicar ou voltar versão na Cloudflare (Workers, PWA, D1) sem estragar o banco nem vazar chave. Use SEMPRE que a pessoa quiser pôr no ar, publicar com pressa, desfazer uma publicação ou aplicar migração num projeto com wrangler, mesmo na primeira vez. Traz a conferência antes e o caminho de volta. Ler erros: logs-cloudflare. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Publicar na Cloudflare
 

@@ -1,6 +1,6 @@
 ---
 name: privacidade-lgpd
-description: "LGPD, vazamento e dados pessoais. Use SEMPRE que alguém tiver o sistema, a loja ou a conta da empresa invadidos, vazar dado de cliente, perder celular ou notebook com cadastros, ou perguntar se precisa avisar e até quando; que a pessoa quiser parar SMS, WhatsApp ou ligação de empresa, saber ou apagar o que têm sobre ela, ou reclamar; que um negócio, app, escola ou associação receber pedido de cliente sobre dados, precisar de aviso de privacidade ou tiver usuários crianças ou adolescentes. Traz o prazo certo de cada caso, que muda para empresa pequena, o que pode ser guardado, as regras de 2026 e mensagens prontas."
+description: "LGPD, vazamento e dados pessoais. Use SEMPRE que alguém tiver o sistema, a loja ou a conta da empresa invadidos, vazar dado de cliente, perder celular ou notebook com cadastros, ou perguntar se precisa avisar e até quando; que a pessoa quiser parar SMS, WhatsApp ou ligação de empresa, saber ou apagar o que têm sobre ela, ou reclamar; que um negócio, app, escola ou associação receber pedido de cliente sobre dados, precisar de aviso de privacidade ou tiver usuários crianças ou adolescentes. Traz o prazo certo de cada caso, que muda para empresa pequena, o que pode ser guardado, as regras de 2026 e mensagens prontas. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Privacidade e LGPD
 

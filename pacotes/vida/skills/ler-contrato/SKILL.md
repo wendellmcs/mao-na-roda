@@ -1,6 +1,6 @@
 ---
 name: ler-contrato
-description: "Ler e negociar contrato de aluguel, academia, curso, internet, prestação de serviço ou compra. Use SEMPRE que a pessoa mandar um contrato, termo ou cláusula, ou perguntar 'posso assinar?', 'isso pode?', 'essa multa é certa?', 'quanto pago para sair?', 'quero cancelar e querem cobrar', 'vou entregar o apartamento antes', 'o dono pediu caução e fiador', 'me arrependi do que assinei', ou quando cobrarem, aumentarem ou mudarem algo diferente do combinado no contrato. Traz a cláusula citada, o que a lei proíbe, o que é ruim e o que falta, a conta do custo de sair e a mensagem pronta pedindo a mudança."
+description: "Ler e negociar contrato de aluguel, academia, curso, internet, prestação de serviço ou compra. Use SEMPRE que a pessoa mandar um contrato, termo ou cláusula, ou perguntar 'posso assinar?', 'isso pode?', 'essa multa é certa?', 'quanto pago para sair?', 'quero cancelar e querem cobrar', 'vou entregar o apartamento antes', 'o dono pediu caução e fiador', 'me arrependi do que assinei', ou quando cobrarem, aumentarem ou mudarem algo diferente do combinado no contrato. Traz a cláusula citada, o que a lei proíbe, o que é ruim e o que falta, a conta do custo de sair e a mensagem pronta pedindo a mudança. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Ler contrato
 

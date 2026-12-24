@@ -1,6 +1,6 @@
 ---
 name: entender-codigo
-description: "Explicar um projeto ou app para quem não programa. Use SEMPRE que a pessoa quiser saber o que a IA fez, como o app funciona, onde ficam os dados, se está seguro ou o que pode mexer, ou receber código pronto. Traz o mapa, um clique seguido de ponta a ponta e os sinais de risco, como chave exposta."
+description: "Explicar um projeto ou app para quem não programa. Use SEMPRE que a pessoa quiser saber o que a IA fez, como o app funciona, onde ficam os dados, se está seguro ou o que pode mexer, ou receber código pronto. Traz o mapa, um clique seguido de ponta a ponta e os sinais de risco, como chave exposta. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Entender o código
 

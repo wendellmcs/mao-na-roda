@@ -1,6 +1,6 @@
 ---
 name: pagina-de-venda
-description: "Texto de página de venda, landing page, site de serviço ou lista de espera. Use SEMPRE que a pessoa for escrever ou melhorar uma página para vender, um título ou botão, ou disser que entram no site e ninguém compra nem chama. Aparecer no Google: aparecer-no-google. Saber se há quem compre: validar-ideia. Preço: orcamento."
+description: "Texto de página de venda, landing page, site de serviço ou lista de espera. Use SEMPRE que a pessoa for escrever ou melhorar uma página para vender, um título ou botão, ou disser que entram no site e ninguém compra nem chama. Aparecer no Google: aparecer-no-google. Saber se há quem compre: validar-ideia. Preço: orcamento. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Página de venda
 

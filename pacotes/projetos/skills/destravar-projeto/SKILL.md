@@ -1,6 +1,6 @@
 ---
 name: destravar-projeto
-description: "Decidir e começar um app, site, sistema, automação, robô ou agente de IA. Use SEMPRE que a pessoa tiver uma ideia, não souber por onde começar, quiser que o cliente marque, peça ou pague sozinho, quiser organizar pedidos, agenda ou clientes, ou tiver recebido proposta ou preço de alguém para fazer um aplicativo ou site e perguntar se vale a pena, quanto custa ou o que fazer. Também quando travou no projeto ou quer um plano para uma IA de código. Traz o que já existe pronto e de graça, com os limites atuais, o primeiro passo para hoje, o que fica de fora e o plano em etapas. Saber se alguém pagaria: validar-ideia."
+description: "Decidir e começar um app, site, sistema, automação, robô ou agente de IA. Use SEMPRE que a pessoa tiver uma ideia, não souber por onde começar, quiser que o cliente marque, peça ou pague sozinho, quiser organizar pedidos, agenda ou clientes, ou tiver recebido proposta ou preço de alguém para fazer um aplicativo ou site e perguntar se vale a pena, quanto custa ou o que fazer. Também quando travou no projeto ou quer um plano para uma IA de código. Traz o que já existe pronto e de graça, com os limites atuais, o primeiro passo para hoje, o que fica de fora e o plano em etapas. Saber se alguém pagaria: validar-ideia. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Destravar projeto
 

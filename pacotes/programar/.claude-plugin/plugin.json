@@ -2,7 +2,7 @@
   "name": "mao-na-roda-programar",
   "displayName": "Mão na Roda: Programar",
   "icon": "./icone.png",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Defeito teimoso, testes, dependências, banco de dados, publicação e app fora do ar.",
   "author": {
     "name": "Mão na Roda"

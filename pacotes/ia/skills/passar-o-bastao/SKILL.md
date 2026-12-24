@@ -1,6 +1,6 @@
 ---
 name: passar-o-bastao
-description: "Texto de passagem para outra conversa, IA ou pessoa continuar um trabalho (código, festa, obra, viagem). Use SEMPRE que a pessoa for trocar de chat ou de IA, o chat estiver no limite, passar a tarefa a alguém, ou colar uma conversa para outro seguir. Traz o que está pronto, o que falta e o que não mandar."
+description: "Texto de passagem para outra conversa, IA ou pessoa continuar um trabalho (código, festa, obra, viagem). Use SEMPRE que a pessoa for trocar de chat ou de IA, o chat estiver no limite, passar a tarefa a alguém, ou colar uma conversa para outro seguir. Traz o que está pronto, o que falta e o que não mandar. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Passar o bastão
 

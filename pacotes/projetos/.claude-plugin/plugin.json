@@ -2,7 +2,7 @@
   "name": "mao-na-roda-projetos",
   "displayName": "Mão na Roda: Projetos",
   "icon": "./icone.png",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Tirar um app ou site da ideia: plano, tela, marca, ícones, APIs públicas e extensões seguras.",
   "author": {
     "name": "Mão na Roda"

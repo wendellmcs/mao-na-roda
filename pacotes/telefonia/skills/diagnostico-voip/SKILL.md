@@ -1,6 +1,6 @@
 ---
 name: diagnostico-voip
-description: "Achar por que a ligação VoIP falhou, a partir de log, CDR ou SIP (FreeSWITCH, Asterisk ou outra central). Use SEMPRE que houver código como 403, 488 ou CALL_REJECTED, hangup cause, trace, ou ligação recusada, muda, só com um lado ouvindo ou que cai no mesmo tempo. Triagem e resposta ao cliente: chamado-n1."
+description: "Achar por que a ligação VoIP falhou, a partir de log, CDR ou SIP (FreeSWITCH, Asterisk ou outra central). Use SEMPRE que houver código como 403, 488 ou CALL_REJECTED, hangup cause, trace, ou ligação recusada, muda, só com um lado ouvindo ou que cai no mesmo tempo. Triagem e resposta ao cliente: chamado-n1. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Diagnóstico de VoIP
 

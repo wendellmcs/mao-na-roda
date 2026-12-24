@@ -1,6 +1,6 @@
 ---
 name: carreira
-description: "Currículo, LinkedIn, vaga e entrevista de emprego. Use SEMPRE que a pessoa procurar trabalho, colar uma vaga ou um currículo, não for chamada, tiver entrevista, quiser mudar de área, procurar sem o chefe saber ou dizer quanto quer ganhar. Não inventa experiência. Ensaiar a conversa em voz alta: conversa-dificil."
+description: "Currículo, LinkedIn, vaga e entrevista de emprego. Use SEMPRE que a pessoa procurar trabalho, colar uma vaga ou um currículo, não for chamada, tiver entrevista, quiser mudar de área, procurar sem o chefe saber ou dizer quanto quer ganhar. Não inventa experiência. Ensaiar a conversa em voz alta: conversa-dificil. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Carreira
 

@@ -1,6 +1,6 @@
 ---
 name: logs-cloudflare
-description: "Ler logs e erros de um Worker ou site já publicado na Cloudflare. Use SEMPRE que algo na Cloudflare der erro (1101, 500), falhar só no ar ou de vez em quando, ou a pessoa quiser saber o que houve em produção. Traz o comando certo e a busca sem expor dados. Só lê: publicar ou voltar versão é publicar-worker."
+description: "Ler logs e erros de um Worker ou site já publicado na Cloudflare. Use SEMPRE que algo na Cloudflare der erro (1101, 500), falhar só no ar ou de vez em quando, ou a pessoa quiser saber o que houve em produção. Traz o comando certo e a busca sem expor dados. Só lê: publicar ou voltar versão é publicar-worker. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Logs da Cloudflare
 

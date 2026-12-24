@@ -2,7 +2,7 @@
   "name": "mao-na-roda-telefonia",
   "displayName": "Mão na Roda: Telefonia",
   "icon": "./icone.png",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Chamados de suporte e diagnóstico de ligações VoIP.",
   "author": {
     "name": "Mão na Roda"

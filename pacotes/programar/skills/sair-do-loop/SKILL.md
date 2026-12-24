@@ -1,6 +1,6 @@
 ---
 name: sair-do-loop
-description: "Achar a causa de um defeito teimoso. Use SEMPRE que um erro voltar, a IA disser que consertou e não consertou, o conserto de uma parte quebrar outra, falhar só no ar ou às vezes, ou a pessoa quiser refazer tudo do zero. Traz como parar, voltar ao que funcionava e provar a causa. Outros iguais: achar-variantes. Na Cloudflare: logs-cloudflare."
+description: "Achar a causa de um defeito teimoso. Use SEMPRE que um erro voltar, a IA disser que consertou e não consertou, o conserto de uma parte quebrar outra, falhar só no ar ou às vezes, ou a pessoa quiser refazer tudo do zero. Traz como parar, voltar ao que funcionava e provar a causa. Outros iguais: achar-variantes. Na Cloudflare: logs-cloudflare. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Sair do loop
 

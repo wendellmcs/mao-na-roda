@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Este plugin traz guias testados (as skills mao-na-roda). Antes de responder a cada pedido, veja se algum guia da lista de skills trata do assunto. Se tratar, abra-o com a ferramenta Skill antes de escrever a resposta, mesmo que saiba responder sozinho: o guia traz regras, prazos e cuidados que mudam a resposta. Se nenhum tratar, responda normalmente, sem citar os guias.'"
+          }
+        ]
+      }
+    ]
+  }
+}

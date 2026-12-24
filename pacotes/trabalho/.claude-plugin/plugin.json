@@ -2,7 +2,7 @@
   "name": "mao-na-roda-trabalho",
   "displayName": "Mão na Roda: Trabalho",
   "icon": "./icone.png",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Preço, proposta, venda, Google, currículo, relatório, reunião, extrato e texto claro.",
   "author": {
     "name": "Mão na Roda"

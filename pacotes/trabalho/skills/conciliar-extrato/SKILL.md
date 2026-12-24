@@ -1,6 +1,6 @@
 ---
 name: conciliar-extrato
-description: "Conferir extrato do banco, Pix ou maquininha com caderno, planilha ou vendas. Use SEMPRE que houver duas listas de valores para comparar, ou a pergunta for quem pagou, quem deve, se o depósito do cartão está certo ou se o caixa bateu, mesmo que o total pareça igual. Traz a conferência linha a linha e a prova que pega erro."
+description: "Conferir extrato do banco, Pix ou maquininha com caderno, planilha ou vendas. Use SEMPRE que houver duas listas de valores para comparar, ou a pergunta for quem pagou, quem deve, se o depósito do cartão está certo ou se o caixa bateu, mesmo que o total pareça igual. Traz a conferência linha a linha e a prova que pega erro. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Conferir o extrato
 

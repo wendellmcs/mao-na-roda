@@ -1,6 +1,6 @@
 ---
 name: validar-ideia
-description: "Saber se alguém pagaria antes de construir ou investir. Use SEMPRE que a pessoa tiver ideia de produto, app ou negócio, quiser gastar dinheiro nela, disser que amigos aprovaram, ou pedir análise de mercado, MVP ou entrevista com clientes. Traz o teste barato e o número que decide. Construir o app: destravar-projeto."
+description: "Saber se alguém pagaria antes de construir ou investir. Use SEMPRE que a pessoa tiver ideia de produto, app ou negócio, quiser gastar dinheiro nela, disser que amigos aprovaram, ou pedir análise de mercado, MVP ou entrevista com clientes. Traz o teste barato e o número que decide. Construir o app: destravar-projeto. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Validar uma ideia
 

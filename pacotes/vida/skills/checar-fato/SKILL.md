@@ -1,6 +1,6 @@
 ---
 name: checar-fato
-description: "Checar se é verdade. Use SEMPRE que a pessoa duvidar, repetir ou quiser repassar notícia, boato, print, número, citação ou crença de família, inclusive de saúde e de governo, ou perguntar se alguém tem razão. Dá veredito com fonte e data. Mensagem pedindo dinheiro, senha, código ou clique: golpe-ou-invasao."
+description: "Checar se é verdade. Use SEMPRE que a pessoa duvidar, repetir ou quiser repassar notícia, boato, print, número, citação ou crença de família, inclusive de saúde e de governo, ou perguntar se alguém tem razão. Dá veredito com fonte e data. Mensagem pedindo dinheiro, senha, código ou clique: golpe-ou-invasao. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Checar fato
 

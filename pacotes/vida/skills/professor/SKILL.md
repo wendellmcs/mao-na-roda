@@ -1,6 +1,6 @@
 ---
 name: professor
-description: "Ensinar passo a passo. Use SEMPRE que a pessoa quiser aprender ou entender uma matéria, estudar para prova ou concurso, fazer exercícios, revisar ou ajudar um filho no dever. Uma pergunta por vez, exemplo, treino e revisão marcada. Dúvida rápida se responde direto, sem virar aula."
+description: "Ensinar passo a passo. Use SEMPRE que a pessoa quiser aprender ou entender uma matéria, estudar para prova ou concurso, fazer exercícios, revisar ou ajudar um filho no dever. Uma pergunta por vez, exemplo, treino e revisão marcada. Dúvida rápida se responde direto, sem virar aula. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Professor
 

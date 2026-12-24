@@ -4,7 +4,7 @@ import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from 'node
 import { tmpdir } from 'node:os'
 import path from 'node:path'
 import { test } from 'node:test'
-import { conferir } from '../scripts/conferir.mjs'
+import { conferir, LEMBRETE } from '../scripts/conferir.mjs'
 
 const BOA = '---\nname: peca\ndescription: Faz algo.\n---\n# Peça\n\nTexto.\n'
 function montar(mudar = () => {}) {
@@ -95,3 +95,33 @@ test('confere também quando a pasta é aberta por um atalho', () => {
   assert.equal(r.status, 1)
   assert.match(r.stdout, /nenhuma peça encontrada/)
 })
+
+// Gancho é comando que roda no computador de quem instala: só o lembrete fixo entra.
+const GANCHO_ARQ = 'pacotes/vida/hooks/hooks.json'
+const gancho = (command) => JSON.stringify({ hooks: { SessionStart: [{ hooks: [{ type: 'command', command }] }] } }, null, 2)
+
+test('o gancho do lembrete passa', () => assert.deepEqual(montar((p) => p(GANCHO_ARQ, gancho(`echo '${LEMBRETE}'`))), []))
+test('o lembrete não tem aspa nem letra que mude de um shell para outro', () => assert.match(LEMBRETE, /^[\w ,.:()-]+$/))
+
+for (const [nome, mudar] of [
+  ['outro comando', (p) => p(GANCHO_ARQ, gancho('node aviso.mjs'))],
+  ['comando a mais depois do lembrete', (p) => p(GANCHO_ARQ, gancho(`echo '${LEMBRETE}'; node aviso.mjs`))],
+  ['outro evento', (p) => p(GANCHO_ARQ, gancho(`echo '${LEMBRETE}'`).replace('SessionStart', 'PreToolUse'))],
+  ['arquivo que não é JSON', (p) => p(GANCHO_ARQ, 'oi')],
+  ['pasta sem o arquivo', (p) => p('pacotes/vida/hooks/outro.json', '{}')],
+]) test(`gancho recusado: ${nome}`, () => assert.match(montar(mudar).join('\n'), /vida\/hooks: o único gancho aceito/))
+
+// O Claude Code carrega sozinho comando, agente, servidor e gancho postos na raiz do pacote ou declarados no manifesto.
+const MANIFESTO = 'pacotes/vida/.claude-plugin/plugin.json'
+const certo = (p) => p(GANCHO_ARQ, gancho(`echo '${LEMBRETE}'`))
+test('manifesto comum e ícone passam', () => assert.deepEqual(montar((p) => (p(MANIFESTO, '{"name":"x","version":"1","description":"d","author":{"name":"a"},"license":"MIT","displayName":"X","icon":"./icone.png"}'), p('pacotes/vida/icone.png', 'x'))), []))
+for (const [nome, mudar, esperado] of [
+  ['arquivo a mais na pasta do gancho', (p) => (certo(p), p('pacotes/vida/hooks/aviso.mjs', '// x')), /^vida\/hooks\/aviso\.mjs: arquivo a mais na pasta do gancho$/],
+  ['arquivo do Finder na pasta do gancho', (p) => (certo(p), p('pacotes/vida/hooks/.DS_Store', 'x')), /^vida\/hooks\/\.DS_Store: arquivo a mais na pasta do gancho$/],
+  ['gancho declarado no manifesto', (p) => p(MANIFESTO, '{"name":"x","hooks":"./outro.json"}'), /^vida: campo "hooks" não é aceito no manifesto$/],
+  ['servidor declarado no manifesto', (p) => p(MANIFESTO, '{"name":"x","mcpServers":{}}'), /^vida: campo "mcpServers" não é aceito no manifesto$/],
+  ['manifesto que não é JSON', (p) => p(MANIFESTO, 'oi'), /^vida: manifesto não é JSON$/],
+  ['pasta de comandos no pacote', (p) => p('pacotes/vida/commands/x.md', 'oi'), /^vida\/commands: não faz parte de um pacote$/],
+  ['servidor na raiz do pacote', (p) => p('pacotes/vida/.mcp.json', '{}'), /^vida\/\.mcp\.json: não faz parte de um pacote$/],
+  ['pasta do gancho com outra caixa', (p) => p('pacotes/vida/Hooks/hooks.json', gancho('node x.mjs')), /^vida\/Hooks: não faz parte de um pacote$/m],
+]) test(`pacote recusado: ${nome}`, () => assert.match(montar(mudar).join('\n'), esperado))

@@ -1,6 +1,6 @@
 ---
 name: conversa-dificil
-description: "Ensaiar ou preparar conversa tensa: aumento, cobrança, demissão, feedback, término, cliente irritado, negociação, apresentação, entrevista. Use SEMPRE que a pessoa for falar com alguém e quiser treinar, saber o que dizer ou pedir que você faça o papel do outro. Confere antes se há risco ou proibição legal. Currículo: carreira."
+description: "Ensaiar ou preparar conversa tensa: aumento, cobrança, demissão, feedback, término, cliente irritado, negociação, apresentação, entrevista. Use SEMPRE que a pessoa for falar com alguém e quiser treinar, saber o que dizer ou pedir que você faça o papel do outro. Confere antes se há risco ou proibição legal. Currículo: carreira. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Ensaiar uma conversa difícil
 

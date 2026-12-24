@@ -1,6 +1,6 @@
 ---
 name: auditar-dependencias
-description: "Risco dos pacotes (bibliotecas) de um projeto. Use SEMPRE que houver package.json, npm audit, pacote estranho, falha conhecida, atualização em dúvida ou projeto recebido de fora, mesmo com '0 vulnerabilities'. Traz a auditoria sem instalar nada e o que fazer com pacote malicioso. Skill, plugin ou MCP: instalar-com-seguranca."
+description: "Risco dos pacotes (bibliotecas) de um projeto. Use SEMPRE que houver package.json, npm audit, pacote estranho, falha conhecida, atualização em dúvida ou projeto recebido de fora, mesmo com '0 vulnerabilities'. Traz a auditoria sem instalar nada e o que fazer com pacote malicioso. Skill, plugin ou MCP: instalar-com-seguranca. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Auditar dependências
 

@@ -1,6 +1,6 @@
 ---
 name: texto-claro
-description: "Corrigir, simplificar, encurtar, escrever ou avaliar aviso, mensagem, e-mail, post ou comunicado em português. Use SEMPRE que a pessoa colar um texto dela ou pedir um, mesmo curto, ou perguntar se está bom para mandar, se parece IA ou da lei de linguagem simples. Não perde prazo nem exceção. Laudo, ata e contrato não são daqui."
+description: "Corrigir, simplificar, encurtar, escrever ou avaliar aviso, mensagem, e-mail, post ou comunicado em português. Use SEMPRE que a pessoa colar um texto dela ou pedir um, mesmo curto, ou perguntar se está bom para mandar, se parece IA ou da lei de linguagem simples. Não perde prazo nem exceção. Laudo, ata e contrato não são daqui. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Texto claro
 

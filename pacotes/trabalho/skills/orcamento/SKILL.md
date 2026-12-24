@@ -1,6 +1,6 @@
 ---
 name: orcamento
-description: "Preço de serviço ou encomenda. Use SEMPRE que a pessoa que trabalha por conta própria, de qualquer profissão, perguntar quanto cobrar ou quanto fica, tiver um cliente esperando o valor, pedir orçamento, pacote mensal, preço de projeto ou valor da hora, mesmo que já dê os custos e pareça só uma conta; ou perguntar quanto cobrar por um pedido a mais, se dá para dar desconto, ou como embutir imposto, taxa de maquininha e parcelas. Traz a conta que não deixa a pessoa no prejuízo, quanto sobra e o preço pronto para passar ao cliente."
+description: "Preço de serviço ou encomenda. Use SEMPRE que a pessoa que trabalha por conta própria, de qualquer profissão, perguntar quanto cobrar ou quanto fica, tiver um cliente esperando o valor, pedir orçamento, pacote mensal, preço de projeto ou valor da hora, mesmo que já dê os custos e pareça só uma conta; ou perguntar quanto cobrar por um pedido a mais, se dá para dar desconto, ou como embutir imposto, taxa de maquininha e parcelas. Traz a conta que não deixa a pessoa no prejuízo, quanto sobra e o preço pronto para passar ao cliente. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Preço de serviço
 

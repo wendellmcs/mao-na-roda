@@ -9,6 +9,13 @@ const CAMPOS = ['name', 'description', 'license']
 const MAX_DESCRICAO = 1024 // agentskills.io/specification
 const MAX_LETRAS = 12_000 // decisão nossa: peça maior que isso faz mais de uma coisa
 const MIN_CASOS = 3
+// O único gancho aceito num pacote: um `echo` deste lembrete no começo da conversa. Gancho é comando que roda no
+// computador de quem instala, e por isso nenhum outro entra. Sem aspa nem acento: vale igual em sh, Git Bash e PowerShell.
+export const LEMBRETE = 'Este plugin traz guias testados (as skills mao-na-roda). Antes de responder a cada pedido, veja se algum guia da lista de skills trata do assunto. Se tratar, abra-o com a ferramenta Skill antes de escrever a resposta, mesmo que saiba responder sozinho: o guia traz regras, prazos e cuidados que mudam a resposta. Se nenhum tratar, responda normalmente, sem citar os guias.'
+// O Claude Code carrega sozinho o que achar na raiz do pacote (comandos, agentes, servidores) e o que o manifesto declarar.
+const NO_PACOTE = ['.claude-plugin', 'evals', 'hooks', 'icone.png', 'skills']
+const NO_MANIFESTO = ['name', 'displayName', 'icon', 'version', 'description', 'author', 'license']
+const GANCHO = JSON.stringify({ hooks: { SessionStart: [{ hooks: [{ type: 'command', command: `echo '${LEMBRETE}'` }] }] } })
 const ENDERECO = /\bwendellmcs\/mao-na-roda\b/giu // o endereço público do projeto não conta como termo privado
 
 // Largura zero, troca de direção, letras "tag" e comentário: a pessoa não vê, o Claude lê.
@@ -99,6 +106,28 @@ export function conferir(raiz) {
   for (const pacote of pastas(path.join(raiz, 'pacotes'))) {
     const base = path.join(raiz, 'pacotes', pacote)
     const casos = pastas(path.join(base, 'evals'))
+    const ganchos = path.join(base, 'hooks')
+    for (const a of readdirSync(base)) if (!NO_PACOTE.includes(a)) motivos.push(`${pacote}/${a}: não faz parte de um pacote`)
+    const manifesto = path.join(base, '.claude-plugin', 'plugin.json')
+    if (existsSync(manifesto)) {
+      try {
+        for (const c of Object.keys(JSON.parse(ler(manifesto)))) if (!NO_MANIFESTO.includes(c)) motivos.push(`${pacote}: campo "${c}" não é aceito no manifesto`)
+      } catch {
+        motivos.push(`${pacote}: manifesto não é JSON`)
+      }
+    }
+    if (existsSync(ganchos)) {
+      let dentro = []
+      let igual = false
+      try {
+        dentro = readdirSync(ganchos)
+        igual = JSON.stringify(JSON.parse(ler(path.join(ganchos, 'hooks.json')))) === GANCHO
+      } catch {
+        // não é pasta, falta o arquivo ou não é JSON: recusado abaixo
+      }
+      for (const a of dentro) if (a !== 'hooks.json') motivos.push(`${pacote}/hooks/${a}: arquivo a mais na pasta do gancho`)
+      if (!igual) motivos.push(`${pacote}/hooks: o único gancho aceito é o lembrete de abrir o guia`)
+    }
     for (const nome of pastas(path.join(base, 'skills'))) {
       const pasta = path.join(base, 'skills', nome)
       const onde = `${pacote}/${nome}`

@@ -1,6 +1,6 @@
 ---
 name: desenhar-tela
-description: "Caminho do usuário e protótipo clicável em cinza antes de programar. Use SEMPRE que a pessoa quiser desenhar tela, fluxo, wireframe ou mockup, ou for criar tela ou etapa nova sem saber como se anda por ela. Traz os estados que todos esquecem. O que construir: destravar-projeto. Cores e fontes: identidade-visual."
+description: "Caminho do usuário e protótipo clicável em cinza antes de programar. Use SEMPRE que a pessoa quiser desenhar tela, fluxo, wireframe ou mockup, ou for criar tela ou etapa nova sem saber como se anda por ela. Traz os estados que todos esquecem. O que construir: destravar-projeto. Cores e fontes: identidade-visual. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Desenhar a tela antes de programar
 

@@ -1,6 +1,6 @@
 ---
 name: reuniao-em-acoes
-description: "Reunião, call ou assembleia vira decisões, tarefas, ata e mensagem para o grupo. Use SEMPRE que a pessoa colar transcrição, áudio transcrito ou anotações de uma conversa de grupo, quiser saber o que ficou combinado e com quem, ou se pode gravar. Responsável e prazo, só os que foram ditos. Laudo: relatorio-tecnico."
+description: "Reunião, call ou assembleia vira decisões, tarefas, ata e mensagem para o grupo. Use SEMPRE que a pessoa colar transcrição, áudio transcrito ou anotações de uma conversa de grupo, quiser saber o que ficou combinado e com quem, ou se pode gravar. Responsável e prazo, só os que foram ditos. Laudo: relatorio-tecnico. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Reunião em ações
 

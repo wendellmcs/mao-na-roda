@@ -185,9 +185,9 @@ Estes 12 foram medidos, corrigidos e medidos de novo **nos mesmos pedidos**, o q
 
 ### Abre pouco no Haiku
 
-Com as descrições finais, o guia certo abriu em **56 de 114 pedidos (49%)**, muito abaixo da meta de 90%. Os pedidos foram feitos de propósito sem citar o guia, e muitos contam uma situação sem pedir nada. Reescrever as descrições levou os 36 primeiros de 17 para 23, nos mesmos pedidos. Para garantir, peça pelo nome: "use o guia checar-fato".
+Com as descrições daquela data, o guia certo abriu em **56 de 114 pedidos (49%)**, muito abaixo da meta de 90%. Os pedidos foram feitos de propósito sem citar o guia, e muitos contam uma situação sem pedir nada. Reescrever as descrições levou os 36 primeiros de 17 para 23, nos mesmos pedidos. Para garantir, peça pelo nome: "use o guia checar-fato".
 
-Aqui cada pacote foi ligado sozinho. Não medimos os seis juntos, nem quantas vezes um guia novo abre sem precisar.
+Aqui cada pacote foi ligado sozinho. Nesta medida ficaram de fora os guias ligados juntos e quantas vezes um guia novo abre sem precisar. Os 47 juntos num pacote de teste e a abertura sem precisar foram medidos depois: veja "Abertura no Haiku, segunda tentativa", no fim. Os seis pacotes instalados de verdade ao mesmo tempo continuam sem medida.
 
 ### Revisão
 
@@ -197,4 +197,42 @@ Agentes de IA leram todos os guias novos tentando reprová-los, e outros releram
 - o script de auditoria podia levar um segredo do computador para fora por causa da configuração de um projeto alheio, e deixava passar um arquivo de versões adulterado;
 - os dois foram reprovados mais de uma vez. A última correção deles foi testada, mas não relida por outro revisor.
 
-Depois da última medida mudaram, sem nova prova: um aviso sobre imóvel na planta em `decisao-dificil`, reiniciar o Chrome em `consertar-claude-no-chrome`, a regra da gestante em `conversa-dificil`, os dois scripts e o trecho que os explica, e uma frase na descrição de `golpe-ou-invasao` e de `destravar-projeto`.
+Depois das duas medidas de nota acima ("Primeira medida" e "Medidos duas vezes") mudaram, sem nova prova de conteúdo: um aviso sobre imóvel na planta em `decisao-dificil`, reiniciar o Chrome em `consertar-claude-no-chrome`, a regra da gestante em `conversa-dificil`, os dois scripts e o trecho que os explica, e uma frase na descrição de `golpe-ou-invasao` e de `destravar-projeto`.
+
+## Abertura no Haiku, segunda tentativa
+
+Em 24/12/2026 medimos só a abertura: se o guia certo abre sozinho. A resposta não recebeu nota. Modelo Haiku, com o Claude limitado a um passo, que é onde ele decide abrir ou não.
+
+Testamos duas mudanças:
+
+- **a frase:** no fim de cada descrição, "Abra este guia antes de responder, mesmo que saiba responder sozinho.";
+- **o lembrete:** um gancho, que é um comando que o pacote roda quando a conversa começa. O nosso é um `echo` que mostra ao Claude um texto fixo, pedindo para ver se algum guia trata do assunto antes de responder.
+
+**Pedidos conhecidos:** os 147 casos de prova deste repositório, cada pacote ligado sozinho, 1 rodada.
+
+| Versão | Abriu o guia certo |
+|---|---|
+| Como estava | 88 de 147 (60%) |
+| Frase no começo da descrição | 112 de 147 (76%) |
+| Frase no fim da descrição | 120 de 147 (82%) |
+| Só o lembrete | 139 de 147 (95%) |
+| **Frase no fim e lembrete, como está publicado** | **141 de 147 (96%)** |
+
+**Pedidos novos:** 62, escritos por quem não viu os guias. São 47 com guia certo e 15 que não pedem guia nenhum. Os 47 guias foram ligados juntos, num pacote só de teste.
+
+| Versão | Rodadas | Abriu o guia certo | Abriu sem precisar |
+|---|---|---|---|
+| Como estava | 1 | 32 de 47 (68%) | 0 de 15 |
+| Frase no começo da descrição | 1 | 39 de 47 (83%) | 0 de 15 |
+| Frase no fim da descrição | 1 | 40 de 47 (85%) | 0 de 15 |
+| Só o lembrete | 3 | 141 de 141 (100%) | 4 de 45 |
+| **Frase no fim e lembrete** | 3 | **140 de 141 (99%)** | **3 de 45** |
+
+### Como ler
+
+- **O lembrete só vale onde gancho roda:** Claude Code (terminal, VS Code e app de computador) e Cowork, segundo a [documentação](https://claude.com/docs/plugins/platform-support). No chat do claude.ai e no celular fica só a frase: conte com algo perto de 85%, não de 99%. Não medimos dentro do chat.
+- **A meta de 90% foi cumprida onde o lembrete roda.** Só com a frase, que é o que sobra onde ele não roda, o teste ficou em 82% e 85%, abaixo da meta.
+- **Uma rodada só engana:** nos 114 pedidos mais antigos, com as mesmas descrições, o guia abriu em 56 numa medida e em 60 na outra, e 18 pedidos trocaram de lado. Diferença de poucos pedidos cabe no acaso.
+- **Abriu sem precisar** em dois pedidos vizinhos de um guia: "me dá uma legenda curtinha pra uma foto" abriu `texto-claro` em 5 de 6 rodadas com lembrete, e "qual a fórmula da área de um círculo?" abriu `professor` em 2 de 6. O custo é ler um guia à toa.
+- **Seis pedidos conhecidos seguem sem abrir.** Três são de `aprovar-em-lote` e têm 4 ou 5 itens, e o próprio guia manda perguntar direto quando são até 5. Dois são de `ler-documento` com o texto já colado na conversa. No último, "programa o app inteiro hoje", abriu `destravar-projeto` no lugar de `desenhar-tela`.
+- **Não medimos:** se a resposta ficou melhor ou pior com a mudança, o Sonnet, o Windows, e os seis pacotes instalados de verdade ao mesmo tempo. Nesse caso o lembrete deve entrar uma vez por pacote.

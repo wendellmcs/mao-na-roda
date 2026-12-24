@@ -1,6 +1,6 @@
 ---
 name: estudar-app
-description: "Estudar um app ou site admirado e tirar o que aproveitar, sem copiar. Use SEMPRE que a pessoa citar um app como modelo, quiser um parecido, mandar prints de referência, comparar com concorrente ou perguntar o que pode copiar. Traz o que a lei protege. Desenhar as telas depois: desenhar-tela."
+description: "Estudar um app ou site admirado e tirar o que aproveitar, sem copiar. Use SEMPRE que a pessoa citar um app como modelo, quiser um parecido, mandar prints de referência, comparar com concorrente ou perguntar o que pode copiar. Traz o que a lei protege. Desenhar as telas depois: desenhar-tela. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Estudar um app de referência
 

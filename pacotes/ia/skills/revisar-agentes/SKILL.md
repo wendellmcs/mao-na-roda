@@ -1,6 +1,6 @@
 ---
 name: revisar-agentes
-description: "Achar onde o Claude erra de novo nas conversas gravadas do Claude Code e propor a regra que evita. Use SEMPRE que a pessoa reclamar que ele repete erro ou perde tempo, pedir balanço da semana, revisão das conversas ou o que pôr no CLAUDE.md. Só o gasto de tokens: ligar-ferramentas."
+description: "Achar onde o Claude erra de novo nas conversas gravadas do Claude Code e propor a regra que evita. Use SEMPRE que a pessoa reclamar que ele repete erro ou perde tempo, pedir balanço da semana, revisão das conversas ou o que pôr no CLAUDE.md. Só o gasto de tokens: ligar-ferramentas. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Revisar os agentes
 

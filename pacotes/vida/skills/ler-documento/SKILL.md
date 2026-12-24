@@ -1,6 +1,6 @@
 ---
 name: ler-documento
-description: "Transformar PDF, Word, PowerPoint ou Excel em texto para ler, resumir, pesquisar ou dar a uma IA. Use SEMPRE que houver apostila, edital, manual, relatório longo ou documento escaneado, ou um arquivo que não abre ou não deixa copiar. Juntar, dividir ou tarjar: arquivos-sem-enviar. Contrato: ler-contrato."
+description: "Transformar PDF, Word, PowerPoint ou Excel em texto para ler, resumir, pesquisar ou dar a uma IA. Use SEMPRE que houver apostila, edital, manual, relatório longo ou documento escaneado, ou um arquivo que não abre ou não deixa copiar. Juntar, dividir ou tarjar: arquivos-sem-enviar. Contrato: ler-contrato. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Ler documento
 

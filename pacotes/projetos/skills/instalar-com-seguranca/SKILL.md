@@ -1,6 +1,6 @@
 ---
 name: instalar-com-seguranca
-description: "Segurança de skill, plugin, MCP, conector ou extensão de IA. Use SEMPRE que a pessoa perguntar 'posso instalar?', 'é seguro?' ou 'é confiável?' sobre um deles, colar um SKILL.md, script ou configuração de MCP que achou na internet, ou contar que algo estranho aconteceu depois de instalar (commit que não fez, chave vazada, conta mexida). Traz a lista de sinais, o veredito e a ordem certa de reação."
+description: "Segurança de skill, plugin, MCP, conector ou extensão de IA. Use SEMPRE que a pessoa perguntar 'posso instalar?', 'é seguro?' ou 'é confiável?' sobre um deles, colar um SKILL.md, script ou configuração de MCP que achou na internet, ou contar que algo estranho aconteceu depois de instalar (commit que não fez, chave vazada, conta mexida). Traz a lista de sinais, o veredito e a ordem certa de reação. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Instalar com segurança
 

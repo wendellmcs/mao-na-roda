@@ -1,6 +1,6 @@
 ---
 name: decisao-dificil
-description: "Decisão cara ou difícil de desfazer: emprego, casa, mudança, curso, compra grande, dívida. Use SEMPRE que a pessoa contar que vai fazer ou está em dúvida sobre algo assim, mesmo já decidida. Traz opções, riscos, regras de FGTS e seguro, recomendação e sinal para voltar atrás. Ideia de negócio: validar-ideia."
+description: "Decisão cara ou difícil de desfazer: emprego, casa, mudança, curso, compra grande, dívida. Use SEMPRE que a pessoa contar que vai fazer ou está em dúvida sobre algo assim, mesmo já decidida. Traz opções, riscos, regras de FGTS e seguro, recomendação e sinal para voltar atrás. Ideia de negócio: validar-ideia. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Decisão difícil
 

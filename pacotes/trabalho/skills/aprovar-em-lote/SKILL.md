@@ -1,6 +1,6 @@
 ---
 name: aprovar-em-lote
-description: "Aprovar ou rejeitar muitos itens um a um: nomes, textos, ideias, fotos, mudanças. Use SEMPRE que houver 6 itens ou mais para a pessoa julgar, escolher ou comentar, mesmo que ela não peça painel. Painel no navegador com Node; no chat, lista numerada. Uma única decisão difícil não é daqui."
+description: "Aprovar ou rejeitar muitos itens um a um: nomes, textos, ideias, fotos, mudanças. Use SEMPRE que houver 6 itens ou mais para a pessoa julgar, escolher ou comentar, mesmo que ela não peça painel. Painel no navegador com Node; no chat, lista numerada. Uma única decisão difícil não é daqui. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Aprovar em lote
 

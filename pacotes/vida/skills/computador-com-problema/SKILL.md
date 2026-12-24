@@ -1,6 +1,6 @@
 ---
 name: computador-com-problema
-description: "Mac ou Windows lento, travando, esquentando, sem som ou microfone, ou HD, pendrive e cartão de memória que dá erro, pede para formatar ou inicializar, ou não aparece. Use SEMPRE que o computador ou um disco falhar, sobretudo com foto ou arquivo sem cópia. Traz a ordem que não perde dados. Espaço e vírus: computador-limpo-e-seguro."
+description: "Mac ou Windows lento, travando, esquentando, sem som ou microfone, ou HD, pendrive e cartão de memória que dá erro, pede para formatar ou inicializar, ou não aparece. Use SEMPRE que o computador ou um disco falhar, sobretudo com foto ou arquivo sem cópia. Traz a ordem que não perde dados. Espaço e vírus: computador-limpo-e-seguro. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Computador com problema
 

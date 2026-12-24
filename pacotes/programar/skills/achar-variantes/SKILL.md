@@ -1,6 +1,6 @@
 ---
 name: achar-variantes
-description: "Procurar outros pontos com o mesmo defeito já achado. Use SEMPRE que um bug ou falha de segurança acabou de ser entendido ou consertado, ou a pessoa suspeitar que se repete em outras telas, rotas ou arquivos. Traz os casos reais com arquivo e linha. Causa ainda desconhecida: sair-do-loop."
+description: "Procurar outros pontos com o mesmo defeito já achado. Use SEMPRE que um bug ou falha de segurança acabou de ser entendido ou consertado, ou a pessoa suspeitar que se repete em outras telas, rotas ou arquivos. Traz os casos reais com arquivo e linha. Causa ainda desconhecida: sair-do-loop. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Achar variantes
 

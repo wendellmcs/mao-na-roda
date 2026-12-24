@@ -1,6 +1,6 @@
 ---
 name: arquivos-sem-enviar
-description: "Arrumar PDF, foto ou planilha no próprio aparelho, sem subir em site desconhecido. Use SEMPRE que a pessoa quiser juntar, dividir, diminuir ou converter arquivo (HEIC, JPG, PDF), tarjar ou esconder CPF e outros dados, tirar a localização ou outros dados escondidos da foto, mandar só uma parte de uma planilha com dados de outras pessoas, mexer em senha de PDF, ou disser 'o site não aceita meu arquivo', 'passou do tamanho', 'preciso mandar os documentos pro INSS/tribunal/gov.br' ou 'é seguro usar site de juntar PDF?'. Traz o passo a passo no iPhone, Android, Mac e Windows, os limites de envio e como conferir antes de mandar."
+description: "Arrumar PDF, foto ou planilha no próprio aparelho, sem subir em site desconhecido. Use SEMPRE que a pessoa quiser juntar, dividir, diminuir ou converter arquivo (HEIC, JPG, PDF), tarjar ou esconder CPF e outros dados, tirar a localização ou outros dados escondidos da foto, mandar só uma parte de uma planilha com dados de outras pessoas, mexer em senha de PDF, ou disser 'o site não aceita meu arquivo', 'passou do tamanho', 'preciso mandar os documentos pro INSS/tribunal/gov.br' ou 'é seguro usar site de juntar PDF?'. Traz o passo a passo no iPhone, Android, Mac e Windows, os limites de envio e como conferir antes de mandar. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Arquivos sem enviar
 

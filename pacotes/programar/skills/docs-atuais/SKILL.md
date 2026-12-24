@@ -1,6 +1,6 @@
 ---
 name: docs-atuais
-description: "Documentação da versão usada antes de escrever código com biblioteca ou API. Use SEMPRE que for programar com biblioteca que muda, atualizar dependência, ou aparecer função que não existe, aviso de deprecated ou erro depois de atualizar. Traz a página oficial da versão certa, sem mandar dado do projeto."
+description: "Documentação da versão usada antes de escrever código com biblioteca ou API. Use SEMPRE que for programar com biblioteca que muda, atualizar dependência, ou aparecer função que não existe, aviso de deprecated ou erro depois de atualizar. Traz a página oficial da versão certa, sem mandar dado do projeto. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Documentação atual
 

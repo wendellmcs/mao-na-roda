@@ -1,6 +1,6 @@
 ---
 name: identidade-visual
-description: "Cores, contraste, fontes e registro de marca para loja, app, site, rótulo ou posts. Use SEMPRE que a pessoa pedir cores, paleta, letras ou visual para um negócio ou app; passar códigos de cor (#) e perguntar se dá para ler, se o texto aparece no fundo, se passa na acessibilidade AA ou o que trocar; reclamar que não se lê o cartão, a placa, o rótulo ou a tela; falar de daltonismo; achar tudo com cara de genérico; ou criar um nome e quiser registrar, proteger ou saber se outro pode usar (INPI). Traz cores com nome e código, a conta certa do contraste e os limites que confundem, fontes gratuitas, regras de uso e o custo atual do INPI."
+description: "Cores, contraste, fontes e registro de marca para loja, app, site, rótulo ou posts. Use SEMPRE que a pessoa pedir cores, paleta, letras ou visual para um negócio ou app; passar códigos de cor (#) e perguntar se dá para ler, se o texto aparece no fundo, se passa na acessibilidade AA ou o que trocar; reclamar que não se lê o cartão, a placa, o rótulo ou a tela; falar de daltonismo; achar tudo com cara de genérico; ou criar um nome e quiser registrar, proteger ou saber se outro pode usar (INPI). Traz cores com nome e código, a conta certa do contraste e os limites que confundem, fontes gratuitas, regras de uso e o custo atual do INPI. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Identidade visual
 

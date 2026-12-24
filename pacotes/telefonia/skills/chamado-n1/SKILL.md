@@ -1,6 +1,6 @@
 ---
 name: chamado-n1
-description: "Chamado de telefonia, de operadora ou central. Use SEMPRE que houver reclamação de ramal mudo, linha ou tronco fora, ligação que cai, não completa ou sai picotada, número marcado como spam, URA ou fila errada, para triar, priorizar, escalar ao N2 ou responder ao cliente. Ler log, CDR ou SIP: diagnostico-voip."
+description: "Chamado de telefonia, de operadora ou central. Use SEMPRE que houver reclamação de ramal mudo, linha ou tronco fora, ligação que cai, não completa ou sai picotada, número marcado como spam, URA ou fila errada, para triar, priorizar, escalar ao N2 ou responder ao cliente. Ler log, CDR ou SIP: diagnostico-voip. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Chamado N1 de telefonia
 

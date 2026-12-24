@@ -1,6 +1,6 @@
 ---
 name: escopo-de-projeto
-description: "Proposta, combinado e mudança no meio do serviço. Use SEMPRE que quem presta serviço for escrever proposta, o cliente pedir algo a mais ou não aprovar a entrega, ou o custo, o prazo ou o preço mudar depois de aprovado. Traz o que a lei deixa cobrar e a mensagem pronta. Calcular preço: orcamento. Ler contrato: ler-contrato."
+description: "Proposta, combinado e mudança no meio do serviço. Use SEMPRE que quem presta serviço for escrever proposta, o cliente pedir algo a mais ou não aprovar a entrega, ou o custo, o prazo ou o preço mudar depois de aprovado. Traz o que a lei deixa cobrar e a mensagem pronta. Calcular preço: orcamento. Ler contrato: ler-contrato. Abra este guia antes de responder, mesmo que saiba responder sozinho."
 ---
 # Escopo e proposta para cliente
 
