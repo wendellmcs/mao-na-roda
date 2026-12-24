@@ -6,7 +6,7 @@ import { join } from 'node:path'
 import { test } from 'node:test'
 import { fileURLToPath } from 'node:url'
 
-const SCRIPT = fileURLToPath(new URL('../bancada/conciliar-extrato/scripts/conciliar.mjs', import.meta.url))
+const SCRIPT = fileURLToPath(new URL('../pacotes/trabalho/skills/conciliar-extrato/scripts/conciliar.mjs', import.meta.url))
 const pasta = mkdtempSync(join(tmpdir(), 'conciliar-'))
 const BANCO = join(pasta, 'banco')
 const CONTROLE = join(pasta, 'controle.csv')
@@ -22,7 +22,7 @@ function rodar(banco, controle, ...opcoes) {
 const csv = (...linhas) => ['data;descricao;valor', ...linhas].join('\n')
 
 test('casa valor igual em data próxima e separa as sobras dos dois lados', () => {
-  const r = rodar(csv('01/09/2026;Mercado;-50,00', '10/09/2026;Tarifa;-9,90'), csv('03/09/2026;Compras;-50,00', '10/09/2026;Cinema;-40,00'))
+  const r = rodar(csv('01/09/2026;Compra Mercado;-50,00', '10/09/2026;Tarifa;-9,90'), csv('03/09/2026;Compras;-50,00', '10/09/2026;Cinema;-40,00'))
   assert.equal(r.codigo, 0)
   assert.match(r.tudo, /Bateram: 1\n/)
   assert.match(r.parte('SÓ NO BANCO'), /BANCO: 1\n {2}10\/09\/2026 {2}-R\$ 9,90 {2}Tarifa$/)
@@ -135,14 +135,14 @@ test('o nome igual vence a data, e sem nome o par duvidoso não entra como certo
   assert.match(rodar(csv('10/01/2026;Pix recebido;100,00'), controle).parte('PROVÁVEIS'), /havia outro igual[^]*João Lima$/)
   assert.match(rodar(csv('10/01/2026;Pix Maria;100,00'), csv('10/01/2026;Maria Lima;100,00', '11/01/2026;Maria Souza;100,00')).parte('PROVÁVEIS'), /havia outro igual/)
   // Mesmo valor em outra época não é dúvida, e desconto de taxa continua com o próprio nome.
-  assert.match(rodar(csv('01/09/2026;A;5,00', '20/09/2026;B;5,00'), csv('01/09/2026;C;5,00', '20/09/2026;D;5,00')).tudo, /Bateram: 2\n/)
+  assert.match(rodar(csv('01/09/2026;Compra A;-5,00', '20/09/2026;Compra B;-5,00'), csv('01/09/2026;C;-5,00', '20/09/2026;D;-5,00')).tudo, /Bateram: 2\n/)
   assert.match(rodar(csv('02/09/2026;Repasse;95,00'), csv('02/09/2026;A;100,00', '02/09/2026;B;100,00')).parte('PROVÁVEIS'), /desconto de taxa/)
   // Quem já tem par pelo nome não é trocado para encaixar outro.
   const firme = rodar(csv('05/09/2026;Maria;9,00', '08/09/2026;X;9,00'), csv('05/09/2026;Maria;9,00', '02/09/2026;João;9,00'))
   assert.match(firme.tudo, /Bateram: 1\n/)
   assert.match(firme.parte('SÓ NO BANCO'), /: 1\n.*X$/)
   // Repetidos de mesmo nome não são dúvida: tanto faz qual é qual.
-  assert.match(rodar(csv('10/01/2026;Café;5,00', '10/01/2026;Café;5,00'), csv('10/01/2026;Padaria;5,00', '10/01/2026;Padaria;5,00')).tudo, /Bateram: 2\n/)
+  assert.match(rodar(csv('10/01/2026;Compra Café;-5,00', '10/01/2026;Compra Café;-5,00'), csv('10/01/2026;Padaria;-5,00', '10/01/2026;Padaria;-5,00')).tudo, /Bateram: 2\n/)
 })
 
 test('ninguém fica sem par quando dá para casar todos', () => {
@@ -246,4 +246,77 @@ test('erro de uso ou de arquivo sai com código 1 e explicação', () => {
   assert.match(rodar(csv('01/09/2026;Saldo;1,00'), bom).erro, /Só há linhas de saldo/)
   assert.match(rodar(csv('10/01;Loja;5,00'), bom).erro, /Não entendi linha 2: 10\/01 Loja 5,00\. A data precisa ter dia, mês e ano/)
   assert.match(rodar('<OFX><STMTTRN><DTPOSTED><TRNAMT>-5.00<NAME>Loja X', bom).erro, /Não entendi lançamento 1: data "", valor "-5\.00" Loja X\./)
+})
+
+test('entrada de mesmo valor com nomes diferentes é provável, e o que bateu com texto diferente aparece', () => {
+  const r = rodar(csv('10/09/2026;Pix recebido Joao Silva;100,00'), csv('10/09/2026;Maria Souza;100,00', '10/09/2026;Joao Silva;150,00'))
+  assert.match(r.tudo, /Bateram: 0\n/)
+  assert.match(r.parte('PROVÁVEIS'), /mesmo valor, nomes diferentes\n.*Joao Silva\n.*Maria Souza/)
+  const curto = rodar(csv('10/09/2026;PIX RECEBIDO ANA;50,00', '10/09/2026;Pix recebido;70,00', '10/09/2026;Bia;80,00'), csv('10/09/2026;Ana;50,00', '10/09/2026;Caio;70,00', '10/09/2026;bia;80,00'))
+  assert.match(curto.parte('Bateram'), /^Bateram: 2\n {2}10\/09\/2026 {2}R\$ 50,00 {2}PIX RECEBIDO ANA {2}= {2}10\/09\/2026 {2}R\$ 50,00 {2}Ana\n {2}e mais 1 com a mesma descrição dos dois lados$/)
+  assert.match(curto.parte('PROVÁVEIS'), /só um lado diz o nome\n.*Pix recebido\n.*Caio/)
+})
+
+test('OFX com identificador repetido avisa que pode ser cópia, sem apagar', () => {
+  const lanc = (id) => `<STMTTRN><DTPOSTED>20260910<TRNAMT>10.00<FITID>${id}\n<MEMO>Ana\n`
+  const controle = csv('10/09/2026;Ana;10,00', '10/09/2026;Ana;10,00')
+  const r = rodar(lanc('A1') + lanc('A1'), controle)
+  assert.match(r.tudo, /Banco: 2 lançamentos/)
+  assert.match(r.tudo, /ATENÇÃO, identificador \(FITID\) repetido em lançamento 1, lançamento 2: pode ser cópia/)
+  assert.doesNotMatch(rodar(lanc('A1') + lanc('A2'), controle).tudo, /FITID/)
+})
+
+test('estorno sem par avisa que pode anular uma venda', () => {
+  const r = rodar(csv('10/09/2026;Pix Ana;100,00', '11/09/2026;Estorno Pix Ana;-100,00', '11/09/2026;Tarifa;-5,00'), csv('10/09/2026;Ana;100,00'))
+  assert.match(r.parte('SÓ NO BANCO'), /Estorno Pix Ana {2}\[pode anular uma venda que bateu\]\n.*Tarifa$/)
+})
+
+test('coluna de saldo não é lida como valor', () => {
+  assert.match(rodar('data;descricao;valor do saldo;valor\n10/09/2026;Ana;999,00;10,00', csv('10/09/2026;Ana;10,00')).tudo, /Banco: 1 lançamentos.*Entrou R\$ 10,00/)
+})
+
+test('uma palavra em comum não prova que é a mesma pessoa', () => {
+  const lado = (a, b, valor = '50,00') => rodar(csv(`10/12/2026;${a};${valor}`), csv(`10/12/2026;${b};${valor}`))
+  const outros = [['PIX RECEBIDO JOAO DA SILVA', 'Maria Silva'], ['PIX MARIA SOUZA', 'Maria Lima'], ['PIX BRUNO MENSALIDADE', 'Mensalidade Ana'], ['Transferência recebida pelo Pix - BRUNO COSTA', 'Ana pagou pelo pix'], ['PIX BRUNO 05/12/2026', 'Ana ref 12/2026'], ['PADARIA SOL LTDA', 'Mercado Lua Ltda'], ['PIX RECEBIDO MARIA SOUZA', 'Zé']]
+  for (const [a, b] of outros) assert.match(lado(a, b).tudo, /Bateram: 0\n[^]*mesmo valor, nomes diferentes/, `${a} = ${b}`)
+  for (const [a, b] of [['PIX RECEBIDO ANA PAULA SOUZA', 'Ana Souza'], ['Pix Zé', 'zé'], ['PIX BRUNO COSTA CPF 123', 'mensalidade Bruno']]) assert.match(lado(a, b).tudo, /Bateram: 1\n/, `${a} = ${b}`)
+  assert.match(lado('PIX ENVIADO MARIA', 'Pago Joao marceneiro', '-50,00').tudo, /Bateram: 0\n/)
+})
+
+test('lê o nome em qualquer coluna de descrição', () => {
+  const banco = csv('10/09/2026;PIX BRUNO COSTA;50,00')
+  for (const controle of ['data;cliente;valor\n10/09/2026;Ana;50,00', 'nome;data;valor\nAna;10/09/2026;50,00', 'data;descricao;cliente;valor\n10/09/2026;mensalidade;Ana;50,00']) {
+    const r = rodar(banco, controle)
+    assert.match(r.tudo, /Bateram: 0\n/, controle)
+    assert.match(r.parte('PROVÁVEIS'), /nomes diferentes\n.*\n.*Ana/, controle)
+  }
+  assert.match(rodar('Data;Lançamento;Detalhes;Valor\n10/09/2026;Pix - Recebido;Bruno Costa;50,00', csv('10/09/2026;Ana;50,00')).parte('PROVÁVEIS'), /Pix - Recebido Bruno Costa/)
+})
+
+test('estorno não casa como certo com despesa, e Pix devolvido também é estorno', () => {
+  const r = rodar(csv('10/09/2026;ESTORNO PIX ANA;-150,00'), csv('10/09/2026;Conta de luz;-150,00'))
+  assert.match(r.tudo, /Bateram: 0\n[^]*só um lado é estorno/)
+  assert.match(rodar(csv('10/09/2026;Pix Ana;100,00', '11/09/2026;PIX DEVOLVIDO ANA;-100,00'), csv('10/09/2026;Ana;100,00')).parte('SÓ NO BANCO'), /pode anular uma venda/)
+  assert.match(rodar(csv('10/09/2026;Estorno Ana;-9,00'), csv('10/09/2026;Devolução Ana;-9,00')).tudo, /Bateram: 1\n/)
+})
+
+test('número, inicial, sobrenome e saída sem Pix também separam pessoas', () => {
+  const lado = (a, b, valor = '50,00') => rodar(csv(`10/12/2026;${a};${valor}`), csv(`10/12/2026;${b};${valor}`)).tudo
+  const outros = [['ALUGUEL AP 101', 'Aluguel ap 202'], ['PIX JOSE A', 'Jose B'], ['PIX MARIA SOUZA', 'Maria de Sá'], ['PIX JOSE MARIA SANTOS', 'Maria'], ['PIX CARLOS SILVA', 'Silva'], ['SISPAG FORNECEDOR JOAO', 'Fornecedor Carlos', '-50,00'], ['PAGTO CONSTRUTORA ALFA', 'Escola do Pedro', '-50,00']]
+  for (const [a, b, valor] of outros) assert.match(lado(a, b, valor), /Bateram: 0\n/, `${a} = ${b}`)
+  const iguais = [['ALUGUEL AP 0101', 'Aluguel ap 101'], ['Transferência para a Ana', 'Ana'], ['MERCADO LUA S/A', 'Mercado Lua'], ['SISPAG FORNECEDOR JOAO', 'Fornecedor João', '-50,00'], ['PIX ANA CPF 123', 'Ana']]
+  for (const [a, b, valor] of iguais) assert.match(lado(a, b, valor), /Bateram: 1\n/, `${a} = ${b}`)
+})
+
+test('venda com estorno do mesmo valor não sai como certa', () => {
+  for (const volta of ['PIX DEVOLVIDO ANA LIMA', 'Estorno', 'CANCELAMENTO DE VENDA']) {
+    const r = rodar(csv('10/09/2026;PIX RECEBIDO ANA LIMA;150,00', `11/09/2026;${volta};-150,00`), csv('10/09/2026;Ana Lima;150,00'))
+    assert.match(r.tudo, /Bateram: 0\n[^]*há um estorno do mesmo valor/, volta)
+    assert.match(r.parte('SÓ NO BANCO'), /pode anular uma venda/, volta)
+  }
+  assert.match(rodar(csv('10/09/2026;PIX ANA;150,00', '11/09/2026;Estorno Bia;-150,00'), csv('10/09/2026;Ana;150,00')).tudo, /Bateram: 1\n/)
+})
+
+test('saldo escrito com letras separadas não vira dinheiro', () => {
+  assert.match(rodar(csv('10/09/2026;Ana;150,00', '10/09/2026;S A L D O;1.150,00'), csv('10/09/2026;Ana;150,00')).tudo, /Banco: 1 lançamentos.*Entrou R\$ 150,00/)
 })

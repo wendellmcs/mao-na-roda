@@ -4,7 +4,7 @@ set -eu
 raiz=$(cd "$(dirname "$0")/.." && pwd)
 saida="$raiz/zips"
 mkdir -p "$saida"
-for p in vida trabalho projetos; do
+for p in vida trabalho projetos programar ia telefonia; do
   tmp=$(mktemp -d)
   mkdir "$tmp/$p"
   cp -R "$raiz/pacotes/$p/.claude-plugin" "$raiz/pacotes/$p/skills" "$raiz/pacotes/$p/icone.png" "$raiz/LICENSE" "$tmp/$p/"

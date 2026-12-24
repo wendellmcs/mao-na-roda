@@ -2,8 +2,10 @@
   "name": "mao-na-roda-trabalho",
   "displayName": "Mão na Roda: Trabalho",
   "icon": "./icone.png",
-  "version": "0.1.0",
-  "description": "Quanto cobrar pelo seu serviço e como aparecer no Google.",
-  "author": { "name": "Mão na Roda" },
+  "version": "0.2.0",
+  "description": "Preço, proposta, venda, Google, currículo, relatório, reunião, extrato e texto claro.",
+  "author": {
+    "name": "Mão na Roda"
+  },
   "license": "MIT"
 }

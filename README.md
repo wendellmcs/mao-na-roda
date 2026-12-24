@@ -2,19 +2,86 @@
 
 # Mão na Roda
 
-Nove guias em português que ajudam o Claude em tarefas comuns de quem vive e trabalha no Brasil. Você pede do seu jeito, e o Claude abre o guia certo quando reconhece o assunto.
+47 guias em português que ajudam o Claude em tarefas comuns de quem vive, trabalha e cria no Brasil. Você pede do seu jeito, e o Claude abre o guia certo quando reconhece o assunto.
 
-| Pacote | Guia | Para quê |
-|---|---|---|
-| **Vida** | `golpe-ou-invasao` | Saber se é golpe e o que fazer se você caiu |
-| | `ler-contrato` | Entender aluguel, academia, curso ou serviço antes de assinar ou sair |
-| | `privacidade-lgpd` | Dados pessoais, vazamento e LGPD |
-| | `arquivos-sem-enviar` | Arrumar PDF, foto e planilha sem subir em site desconhecido |
-| **Trabalho** | `orcamento` | Quanto cobrar pelo seu serviço |
-| | `aparecer-no-google` | Fazer o negócio aparecer no Google e no Maps |
-| **Projetos** | `destravar-projeto` | Tirar um app, site ou automação da ideia |
-| | `identidade-visual` | Cores, contraste, fontes e registro de marca |
-| | `instalar-com-seguranca` | Conferir se uma extensão de IA é segura |
+São 6 pacotes. **Instale só os que você usa:** a lista de guias ocupa um pouco de cada conversa.
+
+### Vida
+
+| Guia | Para quê |
+|---|---|
+| `golpe-ou-invasao` | Saber se é golpe e o que fazer se você caiu |
+| `ler-contrato` | Entender aluguel, academia, curso ou serviço antes de assinar ou sair |
+| `privacidade-lgpd` | Dados pessoais, vazamento e LGPD |
+| `arquivos-sem-enviar` | Arrumar PDF, foto e planilha sem subir em site desconhecido |
+| `ler-documento` | Transformar PDF, Word, PowerPoint e Excel em texto |
+| `checar-fato` | Conferir se uma notícia ou afirmação é verdade |
+| `decisao-dificil` | Decidir algo caro ou difícil de desfazer |
+| `conversa-dificil` | Ensaiar uma conversa tensa |
+| `professor` | Aprender um assunto passo a passo |
+| `computador-com-problema` | Achar por que o Mac ou o Windows está lento ou falhando |
+| `computador-limpo-e-seguro` | Liberar espaço e conferir programa ou Wi-Fi |
+| `rodar-no-mac` | Rodar no Mac um jogo ou programa do Windows |
+
+### Trabalho
+
+| Guia | Para quê |
+|---|---|
+| `orcamento` | Quanto cobrar pelo seu serviço |
+| `escopo-de-projeto` | Proposta, o que entra, o que fica fora e pedido a mais |
+| `validar-ideia` | Saber se alguém pagaria antes de construir |
+| `pagina-de-venda` | Escrever ou consertar a página do seu serviço |
+| `aparecer-no-google` | Fazer o negócio aparecer no Google e no Maps |
+| `carreira` | Currículo, LinkedIn e entrevista, sem inventar nada |
+| `relatorio-tecnico` | Relatório ou parecer a partir do que foi visto |
+| `reuniao-em-acoes` | Transformar a reunião em decisões, tarefas e prazos |
+| `conciliar-extrato` | Comparar o extrato com a sua planilha |
+| `aprovar-em-lote` | Aprovar ou rejeitar muitos itens com comentário |
+| `texto-claro` | Deixar o texto claro e sem jeito de IA |
+
+### Projetos
+
+| Guia | Para quê |
+|---|---|
+| `destravar-projeto` | Tirar um app, site ou automação da ideia |
+| `desenhar-tela` | Desenhar o caminho e um protótipo antes de programar |
+| `identidade-visual` | Cores, contraste, fontes e registro de marca |
+| `gerar-icones` | Ícones de app, extensão e site |
+| `estudar-app` | Aprender com um app que você admira, sem copiar |
+| `achar-api` | Achar uma API pública e gratuita |
+| `instalar-com-seguranca` | Conferir se uma extensão de IA é segura |
+
+### Programar
+
+| Guia | Para quê |
+|---|---|
+| `entender-codigo` | Entender o projeto que a IA fez |
+| `sair-do-loop` | Achar a causa de um defeito que sempre volta |
+| `achar-variantes` | Achou um defeito, procurar os iguais |
+| `rede-de-testes` | Testar o que não pode quebrar |
+| `auditar-dependencias` | Risco dos pacotes npm do projeto |
+| `modelo-de-dados` | Desenhar as tabelas e mudar o banco sem perder dados |
+| `docs-atuais` | Usar a documentação atual de uma biblioteca |
+| `app-fora-do-ar` | Conduzir uma queda e avisar os usuários |
+| `publicar-worker` | Publicar na Cloudflare e voltar versão |
+| `logs-cloudflare` | Ler os erros de um app na Cloudflare |
+
+### IA
+
+| Guia | Para quê |
+|---|---|
+| `ligar-ferramentas` | Ligar Excel, Gmail, Figma, Stripe, n8n e outros ao Claude |
+| `achar-ferramenta` | Achar a ferramenta certa, ou nenhuma |
+| `passar-o-bastao` | Continuar o trabalho em outra conversa |
+| `revisar-agentes` | Achar os erros que o Claude Code repete |
+| `consertar-claude-no-chrome` | Fazer o Claude Code voltar a falar com o Chrome |
+
+### Telefonia
+
+| Guia | Para quê |
+|---|---|
+| `chamado-n1` | Triagem, resposta e escalonamento de chamado |
+| `diagnostico-voip` | Achar por que a ligação caiu ou ficou muda |
 
 ## Instalar
 
@@ -35,6 +102,9 @@ Pela [documentação](https://claude.com/docs/plugins/overview), os guias dos pa
 /plugin install mao-na-roda-vida@mao-na-roda
 /plugin install mao-na-roda-trabalho@mao-na-roda
 /plugin install mao-na-roda-projetos@mao-na-roda
+/plugin install mao-na-roda-programar@mao-na-roda
+/plugin install mao-na-roda-ia@mao-na-roda
+/plugin install mao-na-roda-telefonia@mao-na-roda
 ```
 
 ## Experimente
@@ -45,10 +115,10 @@ Pela [documentação](https://claude.com/docs/plugins/overview), os guias dos pa
 
 ## O que foi testado, e o que não foi
 
-- **Testado no Claude Code:** cada guia foi comparado com o Claude sem ele. No Haiku, o modelo mais leve, todos ajudaram. No Sonnet o ganho foi pequeno, e em 6 dos 9 foi zero.
-- **Nem sempre o guia abre:** na última medida no Haiku, ele abriu em 38 de 43 pedidos.
-- **Não testado:** uso no chat, no celular e no VS Code, e uso por outras pessoas.
-- **Segurança:** a revisão foi feita por um agente de IA, não por advogado nem por empresa de segurança.
+- **Testado no Claude Code, no modelo mais leve (Haiku):** os 47 guias foram comparados com o Claude sem eles. O ganho médio dos 38 guias mais novos é pequeno, e alguns empataram ou perderam. No Sonnet só os 9 primeiros foram medidos, e em 6 deles o ganho foi zero.
+- **Muitas vezes o guia não abre sozinho:** no Haiku, os 9 primeiros abriram em 38 de 43 pedidos, e os mais novos em 56 de 114. Para garantir, peça pelo nome: "use o guia checar-fato".
+- **Não testado:** uso no chat, no celular e no VS Code, os seis pacotes ligados juntos e uso por outras pessoas.
+- **Segurança:** a revisão foi feita por agentes de IA, não por advogado nem por empresa de segurança.
 
 Os números completos, inclusive os ruins, estão em [NOTAS.md](NOTAS.md). A origem de cada ideia está em [ORIGENS.md](ORIGENS.md).
 

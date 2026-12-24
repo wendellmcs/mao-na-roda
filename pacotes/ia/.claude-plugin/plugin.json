@@ -1,0 +1,11 @@
+{
+  "name": "mao-na-roda-ia",
+  "displayName": "Mão na Roda: IA",
+  "icon": "./icone.png",
+  "version": "0.2.0",
+  "description": "Ligar ferramentas ao Claude, achar a certa, consertar a extensão do Chrome e continuar em outra conversa.",
+  "author": {
+    "name": "Mão na Roda"
+  },
+  "license": "MIT"
+}

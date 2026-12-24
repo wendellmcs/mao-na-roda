@@ -120,3 +120,81 @@ Em 24/12/2026 os pacotes passaram a se chamar `mao-na-roda-vida`, `mao-na-roda-t
 ## Publicação
 
 Publicado em 24/12/2026 sem teste no chat, no celular e no VS Code e sem teste com outras pessoas. As medidas são todas do Claude Code.
+
+## De 9 para 47 guias
+
+Em 24/12/2026 entraram 38 guias e três pacotes: programar, IA e telefonia. **Aqui a regra mudou:** até então só ficava o guia que mostrava ganho na prova. Os 38 entraram por decisão do dono do projeto, para juntar tudo num lugar só, e a nota de cada um está abaixo, boa ou ruim. Por isso voltaram também `texto-claro`, `passar-o-bastao` e `conciliar-extrato`, reescritos. Na pasta `bancada` estão as versões velhas dos três: não use, o script de extrato de lá tem erros já corrigidos.
+
+### Como foi medido
+
+114 pedidos, 3 por guia, no Haiku, com **1 rodada só** e o Sonnet de juiz. Cada pedido tem dois critérios de conteúdo, então um critério perdido muda a nota do guia em 0,17: **diferença desse tamanho cabe no acaso**. O Claude da prova só podia ler e buscar arquivos, sem terminal, e por isso os scripts não foram usados nela; eles têm testes próprios. Não houve medida no Sonnet, nem comparação com versões antigas.
+
+### Primeira medida, sem ajuste depois
+
+| Guia | Com o guia | Sem ele | Abriu |
+|---|---|---|---|
+| `chamado-n1` | 1,00 | 0,33 | 2 de 3 |
+| `carreira` | 1,00 | 0,67 | 2 de 3 |
+| `ler-documento` | 1,00 | 0,83 | 0 de 3 |
+| `pagina-de-venda` | 1,00 | 0,83 | 2 de 3 |
+| `relatorio-tecnico` | 1,00 | 0,83 | 2 de 3 |
+| `ligar-ferramentas` | 1,00 | 0,83 | 3 de 3 |
+| `revisar-agentes` | 1,00 | 0,83 | 1 de 3 |
+| `aprovar-em-lote` | 0,83 | 0,67 | 0 de 3 |
+| `app-fora-do-ar` | 0,83 | 0,67 | 1 de 3 |
+| `rodar-no-mac` | 1,00 | 1,00 | 3 de 3 |
+| `gerar-icones` | 1,00 | 1,00 | 1 de 3 |
+| `passar-o-bastao` | 1,00 | 1,00 | 2 de 3 |
+| `achar-ferramenta` | 1,00 | 1,00 | 0 de 3 |
+| `reuniao-em-acoes` | 1,00 | 1,00 | 0 de 3 |
+| `diagnostico-voip` | 1,00 | 1,00 | 0 de 3 |
+| `texto-claro` | 0,83 | 0,83 | 1 de 3 |
+| `logs-cloudflare` | 0,83 | 0,83 | 1 de 3 |
+| `achar-api` | 0,83 | 0,83 | 2 de 3 |
+| `desenhar-tela` | 0,83 | 0,83 | 2 de 3 |
+| `consertar-claude-no-chrome` | 0,83 | 0,83 | 3 de 3 |
+| `professor` | 0,67 | 0,67 | 1 de 3 |
+| `docs-atuais` | 0,67 | 0,67 | 0 de 3 |
+| `checar-fato` | 0,83 | 1,00 | 0 de 3 |
+| `achar-variantes` | 0,83 | 1,00 | 1 de 3 |
+| `entender-codigo` | 0,83 | 1,00 | 1 de 3 |
+| `estudar-app` | 0,83 | 1,00 | 2 de 3 |
+
+- **Média: 0,90 com o pacote e 0,85 sem.** Nos 33 pedidos em que o guia abriu, 0,94 contra 0,83. Nos 45 em que não abriu, 0,88 contra 0,86: ali não há guia nenhum agindo, e a diferença mostra o tamanho do acaso.
+- Pela mesma razão, o ganho de `ler-documento` e `aprovar-em-lote` não é mérito deles, e a perda de `checar-fato` também não é culpa dele: nenhum abriu.
+- Os empates e as perdas dizem que, nesses pedidos, o Claude já se virava sozinho.
+
+### Medidos duas vezes
+
+Estes 12 foram medidos, corrigidos e medidos de novo **nos mesmos pedidos**, o que favorece o guia. O lado sem o guia é o da primeira vez.
+
+| Guia | Sem ele | 1ª vez | 2ª vez | Abriu: 1ª, 2ª |
+|---|---|---|---|---|
+| `computador-com-problema` | 0,83 | 1,00 | 1,00 | 2, 3 de 3 |
+| `computador-limpo-e-seguro` | 0,67 | 0,83 | 1,00 | 1, 1 de 3 |
+| `conversa-dificil` | 1,00 | 0,50 | 1,00 | 2, 2 de 3 |
+| `decisao-dificil` | 0,67 | 0,83 | 0,67 | 3, 3 de 3 |
+| `conciliar-extrato` | 0,83 | 0,83 | 0,83 | 2, 1 de 3 |
+| `escopo-de-projeto` | 1,00 | 0,83 | 0,83 | 1, 2 de 3 |
+| `validar-ideia` | 0,83 | 0,50 | 1,00 | 2, 3 de 3 |
+| `auditar-dependencias` | 1,00 | 1,00 | 0,67 | 1, 2 de 3 |
+| `modelo-de-dados` | 0,67 | 0,83 | 0,83 | 1, 1 de 3 |
+| `publicar-worker` | 0,67 | 0,67 | 0,67 | 0, 1 de 3 |
+| `rede-de-testes` | 0,67 | 0,67 | 1,00 | 1, 2 de 3 |
+| `sair-do-loop` | 0,83 | 0,83 | 0,83 | 1, 2 de 3 |
+
+### Abre pouco no Haiku
+
+Com as descrições finais, o guia certo abriu em **56 de 114 pedidos (49%)**, muito abaixo da meta de 90%. Os pedidos foram feitos de propósito sem citar o guia, e muitos contam uma situação sem pedir nada. Reescrever as descrições levou os 36 primeiros de 17 para 23, nos mesmos pedidos. Para garantir, peça pelo nome: "use o guia checar-fato".
+
+Aqui cada pacote foi ligado sozinho. Não medimos os seis juntos, nem quantas vezes um guia novo abre sem precisar.
+
+### Revisão
+
+Agentes de IA leram todos os guias novos tentando reprová-los, e outros releram as correções. Não é auditoria de advogado, técnico nem empresa de segurança. Os casos mais graves, já corrigidos:
+
+- o script de extrato dava como paga a pessoa errada, ou uma venda que tinha sido estornada;
+- o script de auditoria podia levar um segredo do computador para fora por causa da configuração de um projeto alheio, e deixava passar um arquivo de versões adulterado;
+- os dois foram reprovados mais de uma vez. A última correção deles foi testada, mas não relida por outro revisor.
+
+Depois da última medida mudaram, sem nova prova: um aviso sobre imóvel na planta em `decisao-dificil`, reiniciar o Chrome em `consertar-claude-no-chrome`, a regra da gestante em `conversa-dificil`, os dois scripts e o trecho que os explica, e uma frase na descrição de `golpe-ou-invasao` e de `destravar-projeto`.

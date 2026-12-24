@@ -40,7 +40,7 @@ Entregue um bloco curto, para a pessoa copiar:
 
 > [Trabalho]: R$ [total], em [parcelas, com valor]. Preço válido até [data, 15 dias].
 
-Proposta completa, contrato e resposta a cliente que discute o combinado são outro trabalho. Se pedirem, faça normalmente, sem usar esta peça como modelo.
+Proposta completa, contrato e resposta a cliente que discute o combinado são de escopo-de-projeto. Se essa peça não estiver instalada, faça normalmente, sem usar esta como modelo.
 
 **Cliente que é consumidor final** (pintura na casa, conserto, festa): use este bloco no lugar do outro, porque a lei exige as partes separadas (CDC, art. 40) e a aprovação antes de começar (art. 39, VI):
 

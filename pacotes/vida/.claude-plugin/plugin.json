@@ -2,8 +2,10 @@
   "name": "mao-na-roda-vida",
   "displayName": "Mão na Roda: Vida",
   "icon": "./icone.png",
-  "version": "0.1.0",
-  "description": "Golpe e conta invadida, contratos, dados pessoais e arquivos sem enviar a sites.",
-  "author": { "name": "Mão na Roda" },
+  "version": "0.2.0",
+  "description": "Golpe, contratos, dados pessoais, arquivos, computador, estudo, decisões e conversas difíceis.",
+  "author": {
+    "name": "Mão na Roda"
+  },
   "license": "MIT"
 }
