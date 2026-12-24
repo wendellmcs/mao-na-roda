@@ -1,0 +1,9 @@
+{
+  "name": "mao-na-roda-projetos",
+  "displayName": "Mão na Roda: Projetos",
+  "icon": "./icone.png",
+  "version": "0.1.0",
+  "description": "Começar um app ou site, cores e marca, e conferir se uma extensão de IA é segura.",
+  "author": { "name": "Mão na Roda" },
+  "license": "MIT"
+}

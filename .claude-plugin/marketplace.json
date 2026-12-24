@@ -1,0 +1,10 @@
+{
+  "name": "mao-na-roda",
+  "description": "Peças em português para o Claude, cada uma provada contra o Claude sem ela.",
+  "owner": { "name": "Mão na Roda" },
+  "plugins": [
+    { "name": "mao-na-roda-vida", "source": "./pacotes/vida", "description": "Golpe e conta invadida, contratos, dados pessoais e arquivos sem enviar a sites." },
+    { "name": "mao-na-roda-trabalho", "source": "./pacotes/trabalho", "description": "Quanto cobrar pelo seu serviço e como aparecer no Google." },
+    { "name": "mao-na-roda-projetos", "source": "./pacotes/projetos", "description": "Começar um app ou site, cores e marca, e conferir se uma extensão de IA é segura." }
+  ]
+}
